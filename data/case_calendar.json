@@ -361,7 +361,7 @@
       "type": "hearing",
       "status_override": "held",
       "location": "Virtual (Zoom). Observers may request a link from Debtors' counsel (Cole Schotz, pratkowiak@coleschotz.com per the sale notice).",
-      "notes": "The Auction was originally set for 11/4/26 but adjourned one day to 11/5/26 at 10:00am ET per the Notice of Adjournment of Auction (Docket #430, filed 11/3/26). More than one Qualified Bid was already confirmed received by the Oct 30 deadline, so the auction is still going ahead, just a day later. No stalking horse was ever designated. Not a court hearing — a private process open to Qualified Bidders; results are now expected in a Notice of Auction Results about Nov 6. RESULT (Notice of Auction Results, Docket #437, filed 11/6/26): the Auction produced only a piecemeal sale — Noble IQ to Briggs Management Partners, LLC ($6,284,541 cash + assumed liabilities); some FSG inventory to S & B, Inc. dba WG Henschen ($2,387,000) and Peerless Aerospace LLC ($280,044.31); and the noble.com domain to Booth.com, LTD ($400,000). Other bids for additional assets were not qualified at this time. Objections due 11/9; Sale Hearing 11/16.",
+      "notes": "The Auction was originally set for 11/4/26 but adjourned one day to 11/5/26 at 10:00am ET per the Notice of Adjournment of Auction (Docket #430, filed 11/3/26). More than one Qualified Bid was already confirmed received by the Oct 30 deadline, so the auction is still going ahead, just a day later. No stalking horse was ever designated. Not a court hearing — a private process open to Qualified Bidders; results are now expected in a Notice of Auction Results about Nov 6. RESULT (Notice of Auction Results, Docket #437, filed 11/6/26): the Auction produced only a piecemeal sale — Noble IQ to Briggs Management Partners, LLC ($6,284,541 cash + assumed liabilities); some FSG inventory to S & B, Inc. dba WG Henschen ($2,387,000) and Peerless Aerospace LLC ($280,044.31); and the noble.com domain to Booth.com, LTD ($400,000). Other bids for additional assets were not qualified at this time. Objections due 11/9; Sale Hearing 11/16. UPDATE (Dec 3): Briggs sale approved Nov 14 (Docket #478). Five further winners named Nov 24 (Docket #506). The Debtors' banker names a third Noble IQ bidder, Hale Capital Partners LLC (Docket #459).",
       "resources": [
         {
           "label": "Notice of Sale (key dates)",
@@ -459,14 +459,19 @@
       "time_et": null,
       "title": "Deadline: file combined disclosure statement and plan of liquidation",
       "type": "deadline",
-      "status_override": null,
+      "status_override": "passed",
       "location": null,
-      "notes": "Restated lender-consent milestone from the Third Interim Cash Collateral Order (Docket #338, Exhibit 2), entered 2026-10-14. Replaces the original 2026-10-14 cash-collateral milestone (execute an APA or file a plan + disclosure statement).",
+      "notes": "Restated lender-consent milestone from the Third Interim Cash Collateral Order (Docket #338, Exhibit 2), entered 2026-10-14. Replaces the original 2026-10-14 cash-collateral milestone (execute an APA or file a plan + disclosure statement). UPDATE (Dec 3): The Fourth Interim Cash Collateral Order (Docket #481, Nov 16) lists milestone 1 as \"Reserved\"; the plan/disclosure-statement deadline is no longer stated, and no plan has been filed through Docket #524.",
       "resources": [
         {
           "label": "Third Interim Cash Collateral Order (Exhibit 2, Milestones)",
           "docket_no": "0338",
           "pdf_url": "https://veritaglobal.net/noble/document/2611369261014000000000016"
+        },
+        {
+          "label": "Fourth Interim Cash Collateral Order (milestones, Exhibit 2)",
+          "docket_no": "0481",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261116000000000019"
         }
       ]
     },
@@ -475,14 +480,29 @@
       "time_et": "1:00 PM",
       "title": "Sale Hearing",
       "type": "hearing",
-      "status_override": null,
+      "status_override": "cancelled",
       "location": "US Bankruptcy Court, 824 N. Market Street, Wilmington, DE (before Judge Goldblatt)",
-      "notes": "The hearing where the Court considers approving the winning bid (or the stalking horse bid, if no higher offer emerged). This date now also hosts the continued Final Hearing on cash collateral (continued from 10/16 per the Third Interim Order, Docket #338) and, if contested, the Debtors' motion to reject an unexpired office lease at Lexington Park, MD (Docket #417, objections due 11/9). The previously-adjourned Midwest Pressure Systems administrative-claim motion (Docket #248) was resolved by stipulation on 10/30/2026 (Docket #418) and no longer needs to be heard.",
+      "notes": "The Court entered the sale order for the Briggs sale on Nov 14 (Docket #478), so this hearing did not go forward for that sale. The Nov 16 amended agenda (Docket #480) lists the cash collateral matter as resolved on a certification of counsel (a Fourth Interim Order was entered, Docket #481) with no hearing necessary. No sale order has been filed yet for the other winning bids. Original description: the hearing where the Court considers approving the winning bid.",
       "resources": [
         {
           "label": "Notice of Sale (key dates)",
           "docket_no": "0251",
           "pdf_url": "https://veritaglobal.net/noble/document/2611369260929000000000021"
+        },
+        {
+          "label": "Order approving Briggs sale",
+          "docket_no": "0478",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261114000000000002"
+        },
+        {
+          "label": "Amended agenda",
+          "docket_no": "0480",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261116000000000018"
+        },
+        {
+          "label": "Fourth Interim Cash Collateral Order",
+          "docket_no": "0481",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261116000000000019"
         }
       ]
     },
@@ -493,7 +513,7 @@
       "type": "deadline",
       "status_override": null,
       "location": null,
-      "notes": "Debtors revised this order after informal U.S. Trustee comments and it drew no objections by the Oct 9 deadline (Certification of Counsel, Docket #308); still formally awaiting entry at the Oct 16 hearing, but approval now appears to be a formality. Applies to everyone except government agencies, and includes 503(b)(9) claims. Established by Bar Date Order, Docket #309, entered 10/13/2026.",
+      "notes": "Debtors revised this order after informal U.S. Trustee comments and it drew no objections by the Oct 9 deadline (Certification of Counsel, Docket #308); still formally awaiting entry at the Oct 16 hearing, but approval now appears to be a formality. Applies to everyone except government agencies, and includes 503(b)(9) claims. Established by Bar Date Order, Docket #309, entered 10/13/2026. UPDATE (Dec 3): a creditor (Independent Suppliers Group, Inc.) has written the court about a motion for leave to file a proof of claim after this bar date (Docket #516).",
       "resources": [
         {
           "label": "Bar date motion",
@@ -509,7 +529,7 @@
       "type": "deadline",
       "status_override": null,
       "location": null,
-      "notes": "Per the Bidding Procedures Order (Docket #219). Note: the Third Interim Cash Collateral Order's lender-consent milestones (Docket #338, Exhibit 2, entered 2026-10-14) separately set a later backstop deadline of 2026-12-18 for sale consummation — it's unclear which date controls in practice.",
+      "notes": "Per the Bidding Procedures Order (Docket #219). Note: the Third Interim Cash Collateral Order's lender-consent milestones (Docket #338, Exhibit 2, entered 2026-10-14) separately set a later backstop deadline of 2026-12-18 for sale consummation — it's unclear which date controls in practice. UPDATE (Dec 3): The Fourth Interim Cash Collateral Order (Docket #481) now sets Dec 17, 2026 as the milestone to consummate the sale approved at Docket #478. The Briggs APA's own outside date is 90 days after the petition date (Nov 28), extendable 30 days (Docket #460).",
       "resources": [
         {
           "label": "Notice of Sale (key dates)",
@@ -557,7 +577,7 @@
       "type": "hearing",
       "status_override": null,
       "location": "US Bankruptcy Court, 824 Market St., 5th Fl., Courtroom #5, Wilmington, Delaware (before Judge Goldblatt)",
-      "notes": "Next scheduled omnibus hearing, per the Order Scheduling Omnibus Hearing Date (Docket #444).",
+      "notes": "Next scheduled omnibus hearing, per the Order Scheduling Omnibus Hearing Date (Docket #444). The Fourth Interim Cash Collateral Order (Docket #481) requires the final cash collateral order by this date and the sale to be consummated by this date.",
       "resources": [
         {
           "label": "Order Scheduling Omnibus Hearing Date",
@@ -565,6 +585,55 @@
           "pdf_url": "https://veritaglobal.net/noble/document/2611369261109000000000012"
         }
       ]
+    },
+    {
+      "date_iso": "2026-12-17",
+      "time_et": null,
+      "title": "Milestones: final cash collateral order and closing of the approved Briggs sale",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "Per the Fourth Interim Cash Collateral Order (Docket #481, Exhibit 2): (2) the Final Order must be entered by Dec 17, 2026; (3) the Debtors must consummate the sale approved at Docket #478 under an APA reasonably acceptable to the Prepetition Term Loan Agent by Dec 17, 2026.",
+      "resources": [
+        {
+          "label": "Fourth Interim Cash Collateral Order (Exhibit 2, Milestones)",
+          "docket_no": "0481",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261116000000000019"
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-03-29",
+      "time_et": null,
+      "title": "Deadline to file notices of removal of pending actions",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "The Court enlarged the removal period by 121 days on Dec 2, 2026 (Docket #522), without prejudice to further extension.",
+      "resources": [
+        {
+          "label": "Order enlarging removal period",
+          "docket_no": "0522",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261202000000000001"
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-10",
+      "time_et": null,
+      "title": "Objection deadline: final order on cash collateral",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "Objection deadline for the final cash collateral order, ahead of the Dec 17 final hearing, as carried from the tracker's earlier review of the Fourth Interim Cash Collateral Order (Docket #481); confirm the date against that order.",
+      "resources": [
+        {
+          "label": "Fourth Interim Cash Collateral Order",
+          "docket_no": "0481",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261116000000000019"
+        }
+      ]
     }
-  ]
+  ],
+  "as_of": "2026-12-03"
 }

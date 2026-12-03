@@ -2891,5 +2891,1121 @@
       }
     ],
     "income_statement_note": "Main form Part 4 reports $0 across all lines; no supporting statement-of-operations schedule filed for this entity this period."
+  },
+  {
+    "entity": "Noble Supply & Logistics, LLC",
+    "docket_no": "0492",
+    "case_no": "26-11369",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "cash_flow": [
+      {
+        "section": "receipts",
+        "line_item": "AR Collections",
+        "amount_usd": 7592620
+      },
+      {
+        "section": "receipts",
+        "line_item": "Other Receipts",
+        "amount_usd": 22293
+      },
+      {
+        "section": "receipts",
+        "line_item": "Market Value Movement",
+        "amount_usd": 0
+      },
+      {
+        "section": "receipts",
+        "line_item": "Net Cash Receipts",
+        "amount_usd": 7614913
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Payroll",
+        "amount_usd": -2971650
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Inventory Vendors",
+        "amount_usd": -1031392
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Shipping & Logistics",
+        "amount_usd": -242037
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Rent & Facility Costs",
+        "amount_usd": -163026
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Legal, Accounting & Advisory",
+        "amount_usd": -503532
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Other Vendors",
+        "amount_usd": -270507
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Total Operating Disbursements",
+        "amount_usd": -5182144
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Operating Cash Flow",
+        "amount_usd": 2432769
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Restricted Cash Disbursements",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Blue Torch Paydown (Debt Service)",
+        "amount_usd": -2037500
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Total Other Disbursements",
+        "amount_usd": -2037500
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Total Disbursements",
+        "amount_usd": -7219644
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Disbursements made by third party for the benefit of the estate",
+        "amount_usd": 0
+      }
+    ],
+    "cash_summary": {
+      "beginning_cash": 10225610,
+      "ending_cash": 10620880,
+      "net_cash_flow": 395270
+    },
+    "balance_sheet": [
+      {
+        "section": "assets",
+        "line_item": "Cash and Cash Equivalents",
+        "amount_usd": 9974582
+      },
+      {
+        "section": "assets",
+        "line_item": "Accounts Receivable, Net",
+        "amount_usd": 66768275
+      },
+      {
+        "section": "assets",
+        "line_item": "Intercompany Receivables",
+        "amount_usd": 1165540243
+      },
+      {
+        "section": "assets",
+        "line_item": "Inventory, Net",
+        "amount_usd": 56303235
+      },
+      {
+        "section": "assets",
+        "line_item": "Prepaid Expenses and Other Current Assets",
+        "amount_usd": 15183142
+      },
+      {
+        "section": "assets",
+        "line_item": "Total Current Assets",
+        "amount_usd": 1313769477
+      },
+      {
+        "section": "assets",
+        "line_item": "Fixed Assets, Net",
+        "amount_usd": 3400536
+      },
+      {
+        "section": "assets",
+        "line_item": "Other Assets",
+        "amount_usd": 8117999
+      },
+      {
+        "section": "assets",
+        "line_item": "Accounts receivable over 90 days outstanding (net of allowance) [Part 2b]",
+        "amount_usd": 31168592
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Accounts Payable",
+        "amount_usd": 1056472908
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Credit Card Payable",
+        "amount_usd": -540850
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Accrued and Other Current Liabilities",
+        "amount_usd": -73260286
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Total Current Liabilities",
+        "amount_usd": 982671773
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Long-Term Liabilities",
+        "amount_usd": 277174163
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Postpetition payables (excluding taxes) [Part 2f, main form]",
+        "amount_usd": 4304817
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Postpetition payables past due (excluding taxes) [Part 2g, main form]",
+        "amount_usd": 3401102
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Postpetition taxes payable [Part 2h, main form]",
+        "amount_usd": -109982
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Prepetition secured debt [Part 2k, main form]",
+        "amount_usd": 228873616
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Prepetition priority debt [Part 2l, main form]",
+        "amount_usd": 147233
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Prepetition unsecured debt [Part 2m, main form]",
+        "amount_usd": 329127914
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Total liabilities (debt), main-form classification (j+k+l+m) [Part 2n]",
+        "amount_usd": 562343598
+      },
+      {
+        "section": "equity",
+        "line_item": "Total Equity (support-schedule balance sheet)",
+        "amount_usd": 65442078
+      },
+      {
+        "section": "equity",
+        "line_item": "Ending equity/net worth, main-form classification (e-n) [Part 2o]",
+        "amount_usd": 762944415
+      }
+    ],
+    "balance_sheet_totals": {
+      "total_assets": 1325288013,
+      "total_liabilities": 1259845935,
+      "total_equity": 65442078
+    },
+    "postpetition_taxes_current": true,
+    "notes": "Third Monthly Operating Report (period 10/01/2026-10/31/2026, Months Pending: 2), filed 11/20/2026 as Docket #492. Lead/reporting debtor. Signed by Robert Albergotti, Chief Transformation Officer, 11/20/2026.\n\nFull-time employees fell to 99 (from 252 in the September report and 272 at the order for relief), a 64% reduction since the petition date.\n\nCash: receipts $7.61M (almost all AR collections, $7.59M, versus $15.0M in September) against $7.22M of disbursements, including $2.04M paid to Blue Torch on the term loan. Ending cash per the main form was $10.62M. The bank-balance schedule lists $10.86M in total across accounts, of which about $6.47M sits in the Verita Global professional-fee escrow and $0.40M belongs to K.D. Analytical Consulting. The support balance sheet shows $9.97M of cash for this entity. These three figures are not reconciled in the filing.\n\nOperations: revenue of $6.54M (September: $17.7M) against $6.30M cost of goods sold left a gross profit of only $238K; the net loss was $3.70M (cumulative loss $5.03M since the petition). Net inventory fell to $56.3M at book (from $58.4M); accounts receivable were $66.8M net, $31.2M of it over 90 days. The AR aging schedule totals $64.6M, of which $24.0M is more than 120 days overdue.\n\nPostpetition payables were $4.30M, of which $3.40M was past due. Part 3 shows no assets sold outside the ordinary course in October (the Nov 5 auction and Nov 14 sale order came after month end).\n\nDetailed figures come from the 6-page support schedule (Doc 492-1) shared with K.D. Analytical Consulting, LLC and Noble.com, LLC. The October reports for the other eight Debtors (Docket #493-495, #497-499, #501-502) were not parsed.",
+    "discrepancy_flag": "As in prior periods, the main MOR form's Part 2 liability classification (total liabilities $562,343,598, ending equity $762,944,415) does not match the support-schedule balance sheet (total liabilities $1,259,845,935, total equity $65,442,078). Both reconcile to the same total assets of $1,325,288,013, consistent with two different liability-classification methods; flagged for legal/financial review rather than resolved here.",
+    "income_statement": [
+      {
+        "line_item": "Product Sales",
+        "amount_usd": 6415335,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Service Revenue",
+        "amount_usd": 0,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Training Revenue",
+        "amount_usd": 22250,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Less: Returns & Allowances",
+        "amount_usd": 100411,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Total Revenue",
+        "amount_usd": 6537996,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Product COGS",
+        "amount_usd": 6297591,
+        "section": "cogs"
+      },
+      {
+        "line_item": "Service COGS",
+        "amount_usd": 1916,
+        "section": "cogs"
+      },
+      {
+        "line_item": "Total Cost of Goods Sold",
+        "amount_usd": 6299507,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Gross Profit",
+        "amount_usd": 238489,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Selling Expenses",
+        "amount_usd": 135,
+        "section": "opex"
+      },
+      {
+        "line_item": "Compensation & Payroll Taxes",
+        "amount_usd": 2326663,
+        "section": "opex"
+      },
+      {
+        "line_item": "Employee Benefits",
+        "amount_usd": 279860,
+        "section": "opex"
+      },
+      {
+        "line_item": "Occupancy & Facilities",
+        "amount_usd": 298938,
+        "section": "opex"
+      },
+      {
+        "line_item": "IT & Technology",
+        "amount_usd": 224318,
+        "section": "opex"
+      },
+      {
+        "line_item": "Professional & Consulting Fees",
+        "amount_usd": 7837,
+        "section": "opex"
+      },
+      {
+        "line_item": "Insurance",
+        "amount_usd": 137300,
+        "section": "opex"
+      },
+      {
+        "line_item": "Travel & Entertainment",
+        "amount_usd": 50917,
+        "section": "opex"
+      },
+      {
+        "line_item": "Other G&A",
+        "amount_usd": 24189,
+        "section": "opex"
+      },
+      {
+        "line_item": "Total General & Administrative Expenses",
+        "amount_usd": 3350021,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Legal — Investigation Matters",
+        "amount_usd": 14008,
+        "section": "other"
+      },
+      {
+        "line_item": "Financial Advisor & Restructuring-Related Fees",
+        "amount_usd": 453960,
+        "section": "other"
+      },
+      {
+        "line_item": "Realized Gain/Loss",
+        "amount_usd": 3011,
+        "section": "other"
+      },
+      {
+        "line_item": "Other/Rounding",
+        "amount_usd": 92840,
+        "section": "other"
+      },
+      {
+        "line_item": "Total Other Expense",
+        "amount_usd": 563819,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Depreciation & Amortization",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Interest & Other Income, net",
+        "amount_usd": -12290,
+        "section": "other"
+      },
+      {
+        "line_item": "Other Taxes (Non-Income)",
+        "amount_usd": 3458,
+        "section": "other"
+      },
+      {
+        "line_item": "Reorganization Items",
+        "amount_usd": 31937,
+        "section": "other"
+      },
+      {
+        "line_item": "Net Income (Loss)",
+        "amount_usd": -3698592,
+        "section": "total"
+      }
+    ],
+    "income_statement_note": "From the Doc 492-1 support schedule. Matches the main form's Part 4k current-month loss of $(3,698,592); cumulative loss $(5,027,760). The schedule shows \"Less: Returns & Allowances\" as a positive $100,411 that is added into total revenue (the lines sum to $6,537,996 only on that basis), which looks like a net credit."
+  },
+  {
+    "entity": "K.D. Analytical Consulting, LLC",
+    "docket_no": "0496",
+    "case_no": "26-11369",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "cash_flow": [
+      {
+        "section": "receipts",
+        "line_item": "AR Collections",
+        "amount_usd": 645474
+      },
+      {
+        "section": "receipts",
+        "line_item": "Other Receipts",
+        "amount_usd": 746
+      },
+      {
+        "section": "receipts",
+        "line_item": "Market Value Movement",
+        "amount_usd": 0
+      },
+      {
+        "section": "receipts",
+        "line_item": "Net Cash Receipts",
+        "amount_usd": 646221
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Payroll",
+        "amount_usd": -355163
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Inventory Vendors",
+        "amount_usd": -357125
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Shipping & Logistics",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Rent & Facility Costs",
+        "amount_usd": -31492
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Legal, Accounting & Advisory",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Other Vendors",
+        "amount_usd": -30566
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Total Operating Disbursements",
+        "amount_usd": -774346
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Operating Cash Flow",
+        "amount_usd": -128126
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Restricted Cash Disbursements",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Blue Torch Paydown (Debt Service)",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Total Other Disbursements",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Total Disbursements",
+        "amount_usd": -774346
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Disbursements made by third party for the benefit of the estate",
+        "amount_usd": 0
+      }
+    ],
+    "cash_summary": {
+      "beginning_cash": 364365,
+      "ending_cash": 236239,
+      "net_cash_flow": -128126
+    },
+    "balance_sheet": [
+      {
+        "section": "assets",
+        "line_item": "Cash and Cash Equivalents",
+        "amount_usd": 395724
+      },
+      {
+        "section": "assets",
+        "line_item": "Accounts Receivable, Net",
+        "amount_usd": 1737825
+      },
+      {
+        "section": "assets",
+        "line_item": "Intercompany Receivables",
+        "amount_usd": 46888917
+      },
+      {
+        "section": "assets",
+        "line_item": "Inventory, Net",
+        "amount_usd": 1421400
+      },
+      {
+        "section": "assets",
+        "line_item": "Prepaid Expenses and Other Current Assets",
+        "amount_usd": -713323
+      },
+      {
+        "section": "assets",
+        "line_item": "Total Current Assets",
+        "amount_usd": 49730544
+      },
+      {
+        "section": "assets",
+        "line_item": "Fixed Assets, Net",
+        "amount_usd": 203708
+      },
+      {
+        "section": "assets",
+        "line_item": "Other Assets",
+        "amount_usd": 2783
+      },
+      {
+        "section": "assets",
+        "line_item": "Accounts receivable over 90 days outstanding (net of allowance) [Part 2b]",
+        "amount_usd": 485663
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Accounts Payable",
+        "amount_usd": 24274978
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Credit Card Payable",
+        "amount_usd": -119292
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Accrued and Other Current Liabilities",
+        "amount_usd": 1652952
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Total Current Liabilities",
+        "amount_usd": 25808638
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Long-Term Liabilities",
+        "amount_usd": 114952
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Postpetition payables (excluding taxes) [Part 2f, main form]",
+        "amount_usd": 15870
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Postpetition payables past due (excluding taxes) [Part 2g, main form]",
+        "amount_usd": 14311
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Postpetition taxes payable [Part 2h, main form]",
+        "amount_usd": 192119
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Prepetition secured debt [Part 2k, main form]",
+        "amount_usd": 0
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Prepetition priority debt [Part 2l, main form]",
+        "amount_usd": 102730
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Prepetition unsecured debt [Part 2m, main form]",
+        "amount_usd": 1837851
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Total liabilities (debt), main-form classification (j+k+l+m) [Part 2n]",
+        "amount_usd": 2148571
+      },
+      {
+        "section": "equity",
+        "line_item": "Total Equity (support-schedule balance sheet)",
+        "amount_usd": 24013445
+      },
+      {
+        "section": "equity",
+        "line_item": "Ending equity/net worth, main-form classification (e-n) [Part 2o]",
+        "amount_usd": 47788464
+      }
+    ],
+    "balance_sheet_totals": {
+      "total_assets": 49937034,
+      "total_liabilities": 25923589,
+      "total_equity": 24013445
+    },
+    "postpetition_taxes_current": true,
+    "notes": "Third Monthly Operating Report (period 10/01/2026-10/31/2026), filed 11/20/2026 as Docket #496. K.D. Analytical Consulting is the Debtor that runs the KDA technical-services side of Noble IQ, the business the Court approved selling to Briggs Management Partners, LLC on Nov 14 (Docket #478). It reports 0 full-time employees of its own.\n\nStand-alone results: revenue of $774.5K (mostly service revenue, $712.9K) against $594.9K cost of goods sold, a gross profit of $179.7K and a net loss of $91.6K (cumulative profit $300.2K). Net cash receipts were $646.2K against $774.3K of disbursements, so cash fell $128K. Operating disbursements were mainly payroll ($355K) and inventory vendors ($357K).\n\nMain-form ending cash was $236,239, while the bank schedule lists $396,239 in account x7189 and the support balance sheet shows $395,724; the filing does not reconcile these. Part 3 shows no assets sold in October. Shares the 6-page support schedule at Doc 492-1.",
+    "discrepancy_flag": "Main-form Part 2 liabilities ($2,148,571) differ from the support-schedule balance sheet ($25,923,589) because the two use different classification methods; both tie to the same total assets of $49,937,034. Flagged, not resolved.",
+    "income_statement": [
+      {
+        "line_item": "Product Sales",
+        "amount_usd": 48773,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Service Revenue",
+        "amount_usd": 712904,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Training Revenue",
+        "amount_usd": 33383,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Less: Returns & Allowances",
+        "amount_usd": -20517,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Total Revenue",
+        "amount_usd": 774543,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Product COGS",
+        "amount_usd": 41755,
+        "section": "cogs"
+      },
+      {
+        "line_item": "Service COGS",
+        "amount_usd": 553105,
+        "section": "cogs"
+      },
+      {
+        "line_item": "Total Cost of Goods Sold",
+        "amount_usd": 594860,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Gross Profit",
+        "amount_usd": 179684,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Selling Expenses",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Compensation & Payroll Taxes",
+        "amount_usd": 228688,
+        "section": "opex"
+      },
+      {
+        "line_item": "Employee Benefits",
+        "amount_usd": 4655,
+        "section": "opex"
+      },
+      {
+        "line_item": "Occupancy & Facilities",
+        "amount_usd": 22390,
+        "section": "opex"
+      },
+      {
+        "line_item": "IT & Technology",
+        "amount_usd": 2034,
+        "section": "opex"
+      },
+      {
+        "line_item": "Professional & Consulting Fees",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Insurance",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Travel & Entertainment",
+        "amount_usd": 3976,
+        "section": "opex"
+      },
+      {
+        "line_item": "Other G&A",
+        "amount_usd": 8396,
+        "section": "opex"
+      },
+      {
+        "line_item": "Total General & Administrative Expenses",
+        "amount_usd": 270139,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Legal — Investigation Matters",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Financial Advisor & Restructuring-Related Fees",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Realized Gain/Loss",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Other/Rounding",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Total Other Expense",
+        "amount_usd": 0,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Depreciation & Amortization",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Interest & Other Income, net",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Other Taxes (Non-Income)",
+        "amount_usd": 1156,
+        "section": "other"
+      },
+      {
+        "line_item": "Reorganization Items",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Net Income (Loss)",
+        "amount_usd": -91611,
+        "section": "total"
+      }
+    ],
+    "income_statement_note": "From the Doc 492-1 support schedule; matches the main form's Part 4k current-month loss of $(91,611)."
+  },
+  {
+    "entity": "Noble.com, LLC",
+    "docket_no": "0500",
+    "case_no": "26-11377",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "cash_flow": [
+      {
+        "section": "receipts",
+        "line_item": "AR Collections",
+        "amount_usd": 0
+      },
+      {
+        "section": "receipts",
+        "line_item": "Other Receipts",
+        "amount_usd": 0
+      },
+      {
+        "section": "receipts",
+        "line_item": "Market Value Movement",
+        "amount_usd": 0
+      },
+      {
+        "section": "receipts",
+        "line_item": "Net Cash Receipts",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Payroll",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Inventory Vendors",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Shipping & Logistics",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Rent & Facility Costs",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Legal, Accounting & Advisory",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Other Vendors",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Total Operating Disbursements",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Operating Cash Flow",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Restricted Cash Disbursements",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Blue Torch Paydown (Debt Service)",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Total Other Disbursements",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Total Disbursements",
+        "amount_usd": 0
+      },
+      {
+        "section": "disbursements",
+        "line_item": "Disbursements made by third party for the benefit of the estate",
+        "amount_usd": 0
+      }
+    ],
+    "cash_summary": {
+      "beginning_cash": 0,
+      "ending_cash": 0,
+      "net_cash_flow": 0
+    },
+    "balance_sheet": [
+      {
+        "section": "assets",
+        "line_item": "Cash and Cash Equivalents",
+        "amount_usd": 0
+      },
+      {
+        "section": "assets",
+        "line_item": "Accounts Receivable, Net",
+        "amount_usd": 0
+      },
+      {
+        "section": "assets",
+        "line_item": "Intercompany Receivables",
+        "amount_usd": -416645768
+      },
+      {
+        "section": "assets",
+        "line_item": "Inventory, Net",
+        "amount_usd": 0
+      },
+      {
+        "section": "assets",
+        "line_item": "Prepaid Expenses and Other Current Assets",
+        "amount_usd": 0
+      },
+      {
+        "section": "assets",
+        "line_item": "Total Current Assets",
+        "amount_usd": -416645768
+      },
+      {
+        "section": "assets",
+        "line_item": "Fixed Assets, Net",
+        "amount_usd": 0
+      },
+      {
+        "section": "assets",
+        "line_item": "Other Assets",
+        "amount_usd": 77871968
+      },
+      {
+        "section": "assets",
+        "line_item": "Accounts receivable over 90 days outstanding (net of allowance) [Part 2b]",
+        "amount_usd": 0
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Accounts Payable",
+        "amount_usd": 0
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Credit Card Payable",
+        "amount_usd": 0
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Accrued and Other Current Liabilities",
+        "amount_usd": 48148646
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Total Current Liabilities",
+        "amount_usd": 48148646
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Long-Term Liabilities",
+        "amount_usd": 19240804
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Postpetition payables (excluding taxes) [Part 2f, main form]",
+        "amount_usd": 0
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Postpetition payables past due (excluding taxes) [Part 2g, main form]",
+        "amount_usd": 0
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Postpetition taxes payable [Part 2h, main form]",
+        "amount_usd": 0
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Prepetition secured debt [Part 2k, main form]",
+        "amount_usd": 11606397
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Prepetition priority debt [Part 2l, main form]",
+        "amount_usd": 0
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Prepetition unsecured debt [Part 2m, main form]",
+        "amount_usd": 7634406
+      },
+      {
+        "section": "liabilities",
+        "line_item": "Total liabilities (debt), main-form classification (j+k+l+m) [Part 2n]",
+        "amount_usd": 19240804
+      },
+      {
+        "section": "equity",
+        "line_item": "Total Equity (support-schedule balance sheet)",
+        "amount_usd": -406163250
+      },
+      {
+        "section": "equity",
+        "line_item": "Ending equity/net worth, main-form classification (e-n) [Part 2o]",
+        "amount_usd": -358014604
+      }
+    ],
+    "balance_sheet_totals": {
+      "total_assets": -338773800,
+      "total_liabilities": 67389450,
+      "total_equity": -406163250
+    },
+    "postpetition_taxes_current": true,
+    "notes": "Third Monthly Operating Report (period 10/01/2026-10/31/2026), filed 11/20/2026 as Docket #500. No cash, revenue or expenses in October; this entity holds the noble.com web domain (the Nov 5 auction sold www.noble.com to Booth.com, LTD for $400,000) and carries intercompany balances. Cumulative loss $(1,323,349). Prepetition secured debt of $11,606,397 and unsecured debt of $7,634,406 per the main form. Shares the support schedule at Doc 492-1.",
+    "discrepancy_flag": "Negative intercompany receivables of $(416.6M) produce negative total assets of $(338.8M) on this entity's balance sheet, which is an intercompany-eliminations effect and should not be read as a stand-alone value.",
+    "income_statement": [
+      {
+        "line_item": "Product Sales",
+        "amount_usd": 0,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Service Revenue",
+        "amount_usd": 0,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Training Revenue",
+        "amount_usd": 0,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Less: Returns & Allowances",
+        "amount_usd": 0,
+        "section": "revenue"
+      },
+      {
+        "line_item": "Total Revenue",
+        "amount_usd": 0,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Product COGS",
+        "amount_usd": 0,
+        "section": "cogs"
+      },
+      {
+        "line_item": "Service COGS",
+        "amount_usd": 0,
+        "section": "cogs"
+      },
+      {
+        "line_item": "Total Cost of Goods Sold",
+        "amount_usd": 0,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Gross Profit",
+        "amount_usd": 0,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Selling Expenses",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Compensation & Payroll Taxes",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Employee Benefits",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Occupancy & Facilities",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "IT & Technology",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Professional & Consulting Fees",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Insurance",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Travel & Entertainment",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Other G&A",
+        "amount_usd": 0,
+        "section": "opex"
+      },
+      {
+        "line_item": "Total General & Administrative Expenses",
+        "amount_usd": 0,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Legal — Investigation Matters",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Financial Advisor & Restructuring-Related Fees",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Realized Gain/Loss",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Other/Rounding",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Total Other Expense",
+        "amount_usd": 0,
+        "section": "subtotal"
+      },
+      {
+        "line_item": "Depreciation & Amortization",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Interest & Other Income, net",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Other Taxes (Non-Income)",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Reorganization Items",
+        "amount_usd": 0,
+        "section": "other"
+      },
+      {
+        "line_item": "Net Income (Loss)",
+        "amount_usd": 0,
+        "section": "total"
+      }
+    ],
+    "income_statement_note": "No activity in October per the Doc 492-1 support schedule."
   }
 ]

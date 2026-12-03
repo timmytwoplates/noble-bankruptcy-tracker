@@ -1350,5 +1350,334 @@
         "event": "Next omnibus hearing"
       }
     ]
+  },
+  {
+    "as_of": "2026-11-12",
+    "indicator": "negative",
+    "indicator_label": "Sale objections cleared, but DLA's $8.5M turnover payment just got stayed — and both land the same week as the Sale Hearing",
+    "summary": "Seven filings landed on 11/11/2026, all tied to next week's November 16 Sale Hearing. On the sale front, the Debtors filed an Omnibus Reply (Docket #455) asking the Court to overrule the remaining objections to the Briggs Management Partners sale of the Noble IQ business — most vendor cure objections are moot because those contracts aren't part of the deal, and the government's and a couple of vendors' concerns are being resolved consensually — and filed the finalized Briggs Asset Purchase Agreement plus a proposed sale order (Docket #460). That is incremental good news: the ~$9.35 million piecemeal sale from the November 5 Auction looks on track to be approved, though it still leaves Noble's two largest segments (Defense & Federal Solutions and Supply Chain Services) without a buyer. Separately, the Debtors also filed a sealed supplemental motion (Docket #457/458) adding a handful of new participants to the existing KERP/KEIP retention programs, with a hearing set for December 17. The more consequential news came from the Official Committee of Unsecured Creditors' reservation of rights (Docket #456): the Court's ~$8.46 million order requiring DLA to pay Noble (entered Nov 2, corrected Nov 9) is now subject to a temporary administrative stay from the Delaware District Court while it weighs the government's emergency appeal, with that stay set to expire November 16 at 5:00 p.m. — the same day as the Sale Hearing. The Committee itself says it hasn't yet taken a position on either the sale or cash-collateral motions.",
+    "positive_signals": [
+      "The Debtors' Omnibus Reply moots or consensually resolves nearly all objections to the Briggs/Noble IQ sale, clearing the path for Court approval at the Nov 16 Sale Hearing",
+      "The finalized Briggs APA and proposed sale order are now on file, meaning that piece of the case is essentially ready for the Court to act on",
+      "The KERP/KEIP update reduces, rather than increases, the programs' aggregate cost despite adding participants"
+    ],
+    "risk_signals": [
+      "The ~$8.46 million DLA turnover payment Noble was counting on is now tied up in a District Court stay fight, with the outcome due right around the Sale Hearing itself — a liquidity wildcard at a sensitive moment",
+      "The Unsecured Creditors' Committee has still not committed to supporting the sale or cash-collateral motions and is explicitly reserving the right to object at or before the Nov 16 hearing",
+      "Noble's two largest segments (Defense & Federal Solutions, Supply Chain Services) remain without an announced buyer, and the Nov 14 deadline to file a combined disclosure statement and liquidation plan is now just two days away"
+    ],
+    "watch_next": [
+      {
+        "date": "2026-11-12",
+        "event": "District Court briefing concludes (9:00 a.m.) on the government's motion to stay the DLA turnover order pending appeal"
+      },
+      {
+        "date": "2026-11-14",
+        "event": "Deadline to file combined disclosure statement and plan of liquidation"
+      },
+      {
+        "date": "2026-11-16",
+        "event": "Sale Hearing (also continued Final Hearing on cash collateral) — and the date the temporary stay on the DLA turnover payment expires at 5:00 p.m."
+      },
+      {
+        "date": "2026-11-25",
+        "event": "Objection deadline for the supplemental KERP/KEIP participants motion"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Next Omnibus Hearing, including the KERP/KEIP supplemental motion"
+      }
+    ]
+  },
+  {
+    "as_of": "2026-11-13",
+    "indicator": "negative",
+    "indicator_label": "Only routine/administrative filings since the last check — the real action is still the Nov 16 Sale Hearing and the DLA stay fight",
+    "summary": "Four filings landed on 11/12/2026, none of them changing the big picture. A licensor, Three Four Three, LLC, filed a limited objection to the Briggs/Noble IQ sale (Docket #462), asking to be paid a $230,000 cure amount before its licensed “BioIQ” intellectual property is assigned to Briggs — a routine cure dispute rather than a threat to the sale itself. The Debtors also filed a motion to seal (Docket #463) and the underlying supplemental KERP/KEIP participants motion (Docket #464), formally completing the sealed filing that had been docketed in abbreviated form on 11/11 (Docket #457) — it swaps out eight departed participants for six new ones at a net cost savings, with a hearing set for December 17. Finally, the Debtors filed the routine agenda for next week's hearing (Docket #461). Nothing here changes the sale outlook, the cash-collateral picture, or the unresolved DLA turnover stay — those remain the live issues heading into the November 16 Sale Hearing.",
+    "positive_signals": [
+      "The only new sale-related objection (Three Four Three's cure dispute) is a narrow, dollar-specific disagreement, not an objection to the sale going forward",
+      "The KERP/KEIP participant swap continues to reduce the plans' aggregate cost rather than increase it"
+    ],
+    "risk_signals": [
+      "The Three Four Three objection adds one more unresolved cure-amount dispute to be sorted out before or at the Nov 16 Sale Hearing",
+      "The ~$8.46 million DLA turnover payment remains tied up in the District Court stay fight, with the stay set to expire the same day as the Sale Hearing (Nov 16)",
+      "Noble's two largest segments (Defense & Federal Solutions, Supply Chain Services) still have no announced buyer"
+    ],
+    "watch_next": [
+      {
+        "date": "2026-11-16",
+        "event": "Sale Hearing (also continued Final Hearing on cash collateral) — and the date the temporary stay on the DLA turnover payment expires at 5:00 p.m."
+      },
+      {
+        "date": "2026-11-25",
+        "event": "Objection deadline for the supplemental KERP/KEIP participants motion (Docket #464)"
+      },
+      {
+        "date": "2026-11-27",
+        "event": "Objection deadline for the motion to seal the supplemental KERP/KEIP compensation schedule (Docket #463)"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Next Omnibus Hearing, including the KERP/KEIP supplemental motion"
+      }
+    ]
+  },
+  {
+    "as_of": "2026-11-13",
+    "indicator": "uncertain",
+    "indicator_label": "Noble IQ sale nearly cleared for court approval; bulk of the business still unsold",
+    "summary": "The piecemeal Noble IQ/Briggs sale (~$9.35M) is now effectively uncontested: the Debtors report every objection — including the U.S. government's — has been resolved or dropped via a negotiated sale order, and they expect the court to approve it, possibly without even holding argument at the November 16 hearing. That removes one source of uncertainty, but it only disposes of Noble's smallest segment. No buyer has yet emerged for the much larger Defense & Federal Solutions and Supply Chain Services segments, which make up the bulk of 2025 revenue (~$813M combined), and the cash-collateral final order is still being negotiated rather than agreed. October professional fees also keep climbing (Cole Schotz alone billed $1.38M for the month), adding administrative burn while the larger sale questions remain open.",
+    "positive_signals": [
+      "All known objections to the Briggs/Noble IQ sale — including from the U.S. government, Thermo Fisher, Bering Straits, Oracle and others — have been resolved or adjourned via a negotiated, consensual revised sale order (Docket #472).",
+      "The amended Nov 16 hearing agenda indicates the sale may be approved without a contested hearing, which would let it close faster than a litigated approval.",
+      "The previously pending lease-rejection motion was granted without objection and is now resolved, simplifying the case docket."
+    ],
+    "risk_signals": [
+      "No buyer has emerged for the Defense & Federal Solutions or Supply Chain Services segments — together the large majority of Noble's historical revenue — more than a week after the auction.",
+      "The cash-collateral final order remains a contested matter still being negotiated among the Debtors, the Prepetition Secured Parties, and the Committee, unlike the now-resolved sale objections.",
+      "Professional fees continue to mount: the four Second Monthly Fee Applications filed 11/13 alone total roughly $1.75M in requested October compensation across just four firms (Brown Rudnick, Morris James, FTI Consulting, Cole Schotz), on top of prior months."
+    ],
+    "watch_next": [
+      {
+        "date": "2026-11-14",
+        "event": "Deadline for Debtors to file a combined disclosure statement and plan of liquidation"
+      },
+      {
+        "date": "2026-11-16",
+        "event": "Sale Hearing and cash-collateral Final Hearing, 1:00pm ET — possible entry of the Briggs/Noble IQ sale order, and the outcome of the still-contested cash-collateral final order"
+      },
+      {
+        "date": "2026-11-16",
+        "event": "DLA ~$8.46M turnover-order stay (per the Committee's 11/11 reservation of rights) is set to expire at 5:00pm ET, the same day as the Sale Hearing"
+      },
+      {
+        "date": "2026-12-04",
+        "event": "Objection deadline for the four Second Monthly Fee Applications filed 11/13 (Brown Rudnick, Morris James, FTI Consulting, Cole Schotz)"
+      },
+      {
+        "date": "2026-12-18",
+        "event": "Backstop deadline (per the Third Interim Cash Collateral Order) to consummate the sale of all/substantially all assets"
+      }
+    ]
+  },
+  {
+    "as_of": "2026-11-15",
+    "indicator": "uncertain",
+    "indicator_label": "Briggs/Noble IQ sale order entered; bulk of the business still has no buyer",
+    "summary": "As expected, the Court entered the final Sale Order (Docket #478) on 11/14/2026 approving the Briggs Management Partners purchase of Noble IQ, with the 14-day appeal stay waived so the sale can close immediately. That resolves the smallest, least contested piece of the November 5 Auction. But more than a week after the auction, no buyer has emerged for the Defense & Federal Solutions or Supply Chain Services segments — together roughly $813M of Noble's ~$1.03B 2025 revenue — and the Debtors have not filed anything disclosing a further sale process, stalking horse, or timeline for those larger assets. The case's central open question remains whether and how the bulk of the business gets sold, liquidated, or wound down, not whether the Noble IQ piece would clear court approval.",
+    "positive_signals": [
+      "The Briggs/Noble IQ Sale Order (Docket #478) is now entered and effective immediately (14-day stay waived), removing one source of litigation risk and letting that piece of the sale close without further delay.",
+      "The order resolves the U.S. government's, Thermo Fisher's, Bering Straits', and Oracle's objections through standard carve-outs rather than continued contested litigation.",
+      "No new adverse filings (defaults, further contract terminations, new DOJ action) appeared in this filing cycle."
+    ],
+    "risk_signals": [
+      "No buyer, process update, or disclosed timeline exists yet for the Defense & Federal Solutions or Supply Chain Services segments, which dwarf Noble IQ in revenue.",
+      "The cash-collateral final order and ongoing professional fees continue accruing administrative cost while the larger sale question remains unresolved.",
+      "The Noble IQ sale alone (~$6.3M) is far short of what would be needed to cover the ~$292M in funded secured debt, let alone unsecured claims."
+    ],
+    "watch_next": [
+      {
+        "date": "2026-11-16",
+        "event": "Previously scheduled Sale Hearing date (now likely moot/vacated since the Sale Order already entered 11/14)"
+      },
+      {
+        "date": "2026-12-18",
+        "event": "Cash-collateral milestone backstop deadline to consummate an approved sale (per Third Interim Cash Collateral Order, Docket #338)"
+      },
+      {
+        "date": "TBD",
+        "event": "Any disclosure of a further sale, marketing, or liquidation process for the unsold Defense & Federal Solutions / Supply Chain Services segments"
+      }
+    ]
+  },
+  {
+    "as_of": "2026-11-17",
+    "indicator": "negative",
+    "indicator_label": "Lenders quietly dropped the \"sell substantially all assets\" deadline; only the small Noble IQ deal is now required to close",
+    "summary": "The Fourth Interim Cash Collateral Order (Docket #481, entered 2026-11-16) is the clearest signal yet that no going-concern buyer exists for the bulk of Noble's business. Rather than hold the contested Final Hearing on cash collateral, the Debtors, the Committee, and the secured lenders agreed to a consent order that quietly removed the milestones requiring a sale of substantially all assets, or a filed disclosure statement and liquidation plan, by mid-November. In their place, the only hard requirements left are that a Final Order on cash collateral be entered and that the already-approved, much smaller Briggs Management Partners/Noble IQ sale (Docket #478, ~$6.3M) be consummated — both by December 17, 2026. The Defense & Federal Solutions and Supply Chain Services segments, representing roughly $813M of 2025 revenue, remain without any disclosed buyer, process, or timeline more than two weeks after the November 5 Auction.",
+    "positive_signals": [
+      "The secured lenders, Committee, and Debtors reached another consensual agreement rather than litigating a contested cash-collateral fight, avoiding added legal cost and delay.",
+      "The one deal that is moving (Noble IQ to Briggs) still has a firm, lender-approved deadline (December 17) to close.",
+      "No new defaults, contract terminations, or adverse rulings appeared in this filing cycle; routine professional-fee billing (Triple P TRS: $913,880.18 for October) continued without objection."
+    ],
+    "risk_signals": [
+      "The removal of the \"sell substantially all assets\" and \"file a disclosure statement/plan\" milestones, with no replacement sale-process deadline for the larger segments, suggests the stakeholders no longer expect a near-term going-concern buyer for the bulk of the business.",
+      "With no stalking horse ever designated and no new marketing update since the November 5 Auction, the path for Defense & Federal Solutions and Supply Chain Services (the ~$813M of revenue that actually matters for creditor recoveries) is now undefined.",
+      "Administrative costs (professional fees, CTO compensation) keep accruing against an estate that has so far only monetized a small fraction of Noble's assets (Noble IQ, some FSG inventory, and the noble.com domain — roughly $9.35M total against ~$292M of funded secured debt)."
+    ],
+    "watch_next": [
+      {
+        "date": "2026-11-30",
+        "event": "Objection deadline on the Debtors' routine motion to extend the removal period"
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Objection deadline, final order on cash collateral"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Final Hearing on cash collateral AND deadline to consummate the Briggs/Noble IQ sale (Docket #478) AND hearing on the removal-period motion — three matters now converge on this date"
+      },
+      {
+        "date": "TBD",
+        "event": "Any disclosure of a sale process, marketing update, stalking horse, or liquidation plan for the still-unsold Defense & Federal Solutions / Supply Chain Services segments"
+      }
+    ]
+  },
+  {
+    "as_of": "2026-11-19",
+    "indicator": "negative",
+    "indicator_label": "No new developments since Nov 17 — case continues on the Dec 17 track set by the Fourth Interim Cash Collateral Order",
+    "summary": "The only docket activity since the last update (entries #485-#491) is routine: three unopposed committee-professional fee certificates (Brown Rudnick, Morris James, FTI Consulting, all for the Sept 16-30 period) and four claims-agent certificates of service. Nothing changed about the sale process, the cash-collateral milestones, or the DLA dispute. The case remains on the path set by the Fourth Interim Cash Collateral Order (Docket #481): the Briggs/Noble IQ sale (~$6.3M) must close and a Final Order on cash collateral must be entered by December 17, 2026, while the much larger Defense & Federal Solutions and Supply Chain Services segments (~$813M of 2025 revenue) still have no disclosed buyer or sale-process timeline.",
+    "positive_signals": [
+      "No new defaults, adverse rulings, or contract terminations appeared in this filing cycle.",
+      "Routine professional-fee billing continues to go unopposed, suggesting no friction among case professionals or the Committee over administrative costs so far."
+    ],
+    "risk_signals": [
+      "More than two weeks after the November 5 Auction and over a month since the Fourth Interim Order removed the \"sell substantially all assets\" milestone, there is still no disclosed marketing update, stalking horse, or sale-process timeline for the larger Defense & Federal Solutions and Supply Chain Services segments.",
+      "The case is drifting toward the December 17, 2026 deadline with three separate matters (Final Hearing on cash collateral, Briggs/Noble IQ sale consummation, and the removal-period motion) all converging on that single date, concentrating risk and administrative cost around it."
+    ],
+    "watch_next": [
+      {
+        "date": "2026-11-30",
+        "event": "Objection deadline on the Debtors' routine motion to extend the removal period"
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Objection deadline, final order on cash collateral"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Final Hearing on cash collateral AND deadline to consummate the Briggs/Noble IQ sale (Docket #478) AND hearing on the removal-period motion"
+      },
+      {
+        "date": "TBD",
+        "event": "Any disclosure of a sale process, marketing update, stalking horse, or liquidation plan for the still-unsold Defense & Federal Solutions / Supply Chain Services segments"
+      }
+    ]
+  },
+  {
+    "as_of": "2026-11-21",
+    "indicator": "uncertain",
+    "indicator_label": "Piecemeal sale closing, bulk of business still unsold; employee count has cratered",
+    "summary": "The Briggs/Noble IQ sale and the smaller FSG-inventory and domain-name deals from the November 5 Auction are working through objections toward the November 16 Sale Hearing, but no buyer has yet been announced for the much larger Defense & Federal Solutions or Supply Chain Services segments that make up the bulk of Noble's revenue. The October Monthly Operating Reports (filed 11/20, Docket #492-502) show modest positive cash flow at the lead debtor ($395K net for the month) and a narrower net loss ($3.7M vs. $7.0M in September), but full-time employees fell from 252 to 99 in a single month — by far the steepest headcount decline since the petition date — consistent with the unsold business units continuing to wind down operations while a buyer for them remains undetermined.",
+    "positive_signals": [
+      "Lead debtor's operating cash flow stayed positive in October ($2.4M) even after the scheduled $2.0M Blue Torch debt-service paydown, and the net loss narrowed versus September.",
+      "Three of eleven debtors (Noble Supply & Logistics, K.D. Analytical, Noble.com) continue to file complete, internally-consistent financial support schedules each month; the other eight remain clean, simple $0 filings with no new compliance red flags.",
+      "No new litigation, default notices, or adverse court rulings landed in this batch — all 11 new filings were routine Monthly Operating Reports."
+    ],
+    "risk_signals": [
+      "Full-time employee count dropped from 252 to 99 in one month (down from 272 at the petition date) — a loss of 153 jobs with no explanation given in the filings, suggesting significant further contraction of the unsold business.",
+      "No stalking horse or going-concern buyer has emerged for the Defense & Federal Solutions or Supply Chain Services segments — together the large majority of Noble's ~$1B+ 2025 revenue — more than two weeks after the Auction.",
+      "The same $700M+ balance-sheet classification discrepancy between the main MOR form and the support schedule persists unresolved for a third straight month across all three active-filing entities."
+    ],
+    "watch_next": [
+      {
+        "date": "2026-11-16",
+        "event": "Sale Hearing to approve the Briggs/Noble IQ, FSG-inventory, and domain-name sales (may have occurred — check docket for ruling)"
+      },
+      {
+        "date": "2026-11-30",
+        "event": "Objection deadline for Debtors' motion to enlarge the period to remove actions (Docket #484)"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Hearing on Debtors' motion to enlarge removal period (Docket #484)"
+      },
+      {
+        "date": "2026-12-20",
+        "event": "Next Monthly Operating Reports (November 2026 period) expected"
+      }
+    ]
+  },
+  {
+    "as_of": "2026-11-23",
+    "indicator": "uncertain",
+    "indicator_label": "No material developments since Nov 21 — only routine professional-fee paperwork filed",
+    "summary": "The only new filings since the last check are three Certificates of No Objection confirming that nobody contested the first-month fee bills of Noble's lead counsel (Kirkland & Ellis), Delaware co-counsel (Cole Schotz), and claims agent (Verita Global) for the August 30–September 30, 2026 period — routine administrative housekeeping that lets those professionals get paid without a hearing. The underlying picture is unchanged from the November 21 assessment: the Briggs/Noble IQ, FSG-inventory, and domain-name sales are the only announced buyers, the much larger Defense & Federal Solutions and Supply Chain Services segments remain unsold, and the sharp October headcount drop (252 to 99 employees) is still the most concerning unexplained data point in the case.",
+    "positive_signals": [
+      "No objections were raised to the first-month fee applications of three of the Debtors' key professionals (Kirkland & Ellis, Cole Schotz, and Verita Global), a sign the fee-review process is running smoothly with no disputes over professional compensation.",
+      "Lead debtor's October operating cash flow stayed positive ($2.4M) even after a scheduled $2.0M Blue Torch debt-service paydown, and the net loss narrowed versus September."
+    ],
+    "risk_signals": [
+      "No stalking horse or going-concern buyer has emerged for the Defense & Federal Solutions or Supply Chain Services segments — together the large majority of Noble's ~$1B+ 2025 revenue — nearly three weeks after the Auction.",
+      "Full-time employee count dropped from 252 to 99 in a single month (October), with no explanation given in the filings, suggesting significant further contraction of the unsold business.",
+      "The ~$700M+ balance-sheet classification discrepancy between the main MOR form and the support schedule has now persisted unresolved for a third straight month across all three active-filing entities."
+    ],
+    "watch_next": [
+      {
+        "date": "2026-11-30",
+        "event": "Objection deadline for Debtors' motion to enlarge the period to remove actions (Docket #484)"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Hearing on Debtors' motion to enlarge removal period (Docket #484)"
+      },
+      {
+        "date": "2026-12-20",
+        "event": "Next Monthly Operating Reports (November 2026 period) expected"
+      }
+    ]
+  },
+  {
+    "as_of": "2026-11-24",
+    "indicator": "uncertain",
+    "indicator_label": "Five more small leftover-asset sales named — still no buyer for the big segments",
+    "summary": "The Debtors named five more Successful Bidders for leftover \"Additional Assets\" (Docket #506, backed by a Second Supplemental Lansio Declaration, Docket #507): Wright Tool Company ($1.72M), HC Merchandisers/Proponent Defense ($5.86M), DarkPulse ($0.45M), RBA ($0.05M), and Leider Enterprises/Connect Distributors ($0.25M), about $8.33 million combined on top of the ~$9.35 million already approved from the Briggs/Noble IQ, WG Henschen, Peerless Aerospace and domain-name deals. That brings total announced asset-sale proceeds to roughly $17.7 million against about $255.6 million of secured debt. As with the earlier rounds, this is piecemeal monetization of smaller pieces — no stalking horse was ever designated, and the much larger Defense & Federal Solutions and Supply Chain Services segments (together the bulk of Noble's 2025 revenue) still have no announced buyer nearly three weeks after the Auction. Proposed sale orders for these five new deals haven't been filed yet, so objections (including likely government reservations on any contracts involved) are still to come.",
+    "positive_signals": [
+      "Five additional leftover-asset sales were successfully negotiated and named, adding roughly $8.33 million in proceeds and showing the Debtors continuing to monetize assets outside the formal Auction rather than letting them sit unsold.",
+      "Portage Point represents it ran a broad process for these Additional Bids (172 parties contacted, 78 NDAs, 78 given diligence, 11 indications of interest) and found no insider dealing or collusion among the winning bidders."
+    ],
+    "risk_signals": [
+      "Still no stalking horse or going-concern buyer for the Defense & Federal Solutions or Supply Chain Services segments — together the large majority of Noble's revenue — nearly three weeks after the Auction.",
+      "The declaration discloses that Robert McWilliams, former CEO of debtor Federal Resources Supply Company and a principal of the Noble IQ backup bidder (Forward Readiness, LLC), is also a principal of new winning bidder Wright Tool Company — a related-party pattern worth watching even though Portage Point says it saw no collusion.",
+      "Total announced sale proceeds across all nine deals (~$17.7M) remain a small fraction of the roughly $255.6M of secured debt, underscoring how far piecemeal asset sales are from making secured creditors whole, let alone unsecured ones."
+    ],
+    "watch_next": [
+      {
+        "date": "2026-11-30",
+        "event": "Objection deadline for Debtors' motion to enlarge the period to remove actions (Docket #484)"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Hearing on Debtors' motion to enlarge removal period (Docket #484); also the Final Cash Collateral Hearing and the consent-order deadline to consummate the Briggs/Noble IQ sale"
+      },
+      {
+        "date": "2026-12-20",
+        "event": "Next Monthly Operating Reports (November 2026 period) expected"
+      }
+    ]
+  },
+  {
+    "as_of": "2026-12-03",
+    "indicator": "negative",
+    "indicator_label": "Noble IQ sale approved and eight more buyers named, but the case is a wind-down and the largest segments still have no buyer",
+    "summary": "Catching up on Nov 11 to Dec 2 (Docket #454 to #524). The Court approved the sale of the Noble IQ business to Briggs Management Partners, LLC on Nov 14 (Docket #478) at $6,230,147.90 cash, slightly below the $6,284,451 in the asset purchase agreement. The order says no federal contract moves to Briggs without the agency's written consent and leaves the Debtors to collect federal receivables and pass them on. The Nov 16 sale hearing was not needed. On Nov 24 the Debtors named winners for five more groups of assets bid outside the auction: Proponent Defense ($5.86M, inventory), Wright Tool ($1.72M, contracts and inventory), DarkPulse ($0.45M), RBA ($0.05M) and Connect Distributors ($0.25M), $8.33M in all. Announced cash across nine winning bids is about $17.6M, against roughly $255.6M of secured debt; only the Briggs deal is court-approved so far. The Fourth Interim Cash Collateral Order (Nov 16) now requires the Briggs sale to close and the final cash collateral order to be entered by Dec 17, and it drops the plan and disclosure statement deadline; no plan has been filed. The lead debtor's October operating report shows $10.6M of cash at month end, a $3.7M net loss, $56.3M of net inventory at book value, and just 99 full-time employees (down from 272 at the petition date and 252 in September). Housekeeping: more KERP/KEIP participants approved (Dec 1), the removal deadline extended to March 29, 2027, and more lease rejections requested.",
+    "positive_signals": [
+      "The Noble IQ business now has a court-approved buyer, with a binding backup bid behind it",
+      "Eight other buyers have been named, bringing announced cash to about $17.6M",
+      "Lead debtor ended October with $10.6M of cash; receipts ($7.6M) slightly exceeded disbursements ($7.2M)",
+      "Objections to the Briggs sale were resolved without a contested hearing"
+    ],
+    "risk_signals": [
+      "Defense & Federal Solutions, Supply Chain Services and Noble International still have no buyer for the business",
+      "Announced sale cash is a small fraction of the roughly $255.6M secured debt, so little is likely to reach unsecured creditors",
+      "No plan or disclosure statement has been filed and the lender milestone for it has been dropped",
+      "The Briggs sale must close by Dec 17; no federal contract transfers to Briggs without each agency's consent",
+      "Five Nov 24 sales do not identify which contracts are being sold, and no sale orders have been filed for them or for WG Henschen, Peerless or Booth.com",
+      "A principal of the Noble IQ backup bidder (a former CEO of a Debtor) is also a principal of Wright Tool; the banker says no bidder is an insider",
+      "Headcount at the lead debtor fell to 99 in October (272 at filing), a sign the operating business is being wound down",
+      "Headcount at the lead debtor fell to 99 in October (272 at filing), a sign the operating business is being wound down"
+    ],
+    "watch_next": [
+      {
+        "date": "2026-12-17",
+        "event": "Closing deadline for the Briggs sale; Final Order deadline on cash collateral; omnibus hearing"
+      },
+      {
+        "date": "2027-03-29",
+        "event": "Deadline to file notices of removal (extended)"
+      }
+    ]
   }
 ]

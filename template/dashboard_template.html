@@ -902,8 +902,8 @@ __DATA_JSON__
     $('#sr-stats').innerHTML = `
       <div class="stat-tile"><div class="label">Cash in winning bids</div><div class="value">${fmtUSD(sr.totals.winning_cash_usd)}</div></div>
       <div class="stat-tile"><div class="label">Winning bids / buyers</div><div class="value">${sr.totals.deal_count}</div></div>
-      <div class="stat-tile"><div class="label">Court approval</div><div class="value" style="font-size:14px; line-height:1.4;">Sale Hearing ${fmtDate(sr.auction.sale_hearing.slice(0,10))}, 1:00 PM ET</div></div>`;
-    $('#sr-cite').innerHTML = citeHtml(sr.auction.notice_docket, 'Notice of Auction Results') +
+      <div class="stat-tile"><div class="label">Court approval</div><div class="value" style="font-size:14px; line-height:1.4;">${sr.auction.approval_text || ('Sale Hearing ' + fmtDate(sr.auction.sale_hearing.slice(0,10)) + ', 1:00 PM ET')}</div></div>`;
+    $('#sr-cite').innerHTML = citeHtml(sr.auction.cite_dockets || sr.auction.notice_docket, 'Key filings') +
       '<div class="source-cite" style="padding-bottom:0;">' + sr.totals.note + '</div>';
 
     const dealsBody = $('#sr-deals');
@@ -916,7 +916,7 @@ __DATA_JSON__
         <td><b>${d.asset}</b><div class="source-cite" style="padding-bottom:0;">${d.unit_note}</div></td>
         <td><b>${d.buyer}</b><div class="source-cite" style="padding-bottom:0;">${d.role}</div></td>
         <td><span class="mono tabular">${d.bid}</span>${backup}</td>
-        <td><span class="pill ${d.gov_flag}">${d.gov_label}</span><div style="font-size:12.5px; color:var(--text-secondary); margin-top:6px;">${d.gov_detail}</div></td>`;
+        <td><span class="pill ${d.gov_flag}">${d.gov_label}</span><div style="font-size:12.5px; color:var(--text-secondary); margin-top:6px;">${d.gov_detail}</div><div style="margin-top:4px;">${citeHtml(d.docket)}</div></td>`;
       dealsBody.appendChild(tr);
     });
 
@@ -1114,7 +1114,8 @@ __DATA_JSON__
   mors.forEach(m => {
     const btn = document.createElement('button');
     btn.className = 'entity-btn';
-    btn.textContent = m.entity.replace(', LLC','').replace(', Inc.','');
+    const monthTag = new Date(m.period_end + 'T12:00:00').toLocaleString('en-US', {month:'short'});
+    btn.textContent = m.entity.replace(', LLC','').replace(', Inc.','') + ' · ' + monthTag;
     btn.addEventListener('click', () => selectEntity(m.docket_no));
     btn.dataset.docket = m.docket_no;
     picker.appendChild(btn);

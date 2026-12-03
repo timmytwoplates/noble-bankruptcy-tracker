@@ -1,104 +1,171 @@
 {
-  "as_of": "2026-11-11",
-  "intro": "The Debtors ran the auction on Nov 5, 2026 (virtual, via Zoom) and filed the Notice of Auction Results on Nov 6. Every bid below is still \"subject to agreement on definitive documentation\", and the final asset purchase agreements control over the notice's summary. As of the Nov 9 objection deadline the Debtors had not filed an asset purchase agreement, a list of designated contracts, or a proposed sale order (Docket #443, para. 8). The court has not yet approved any sale; the Sale Hearing is Nov 16, 2026 at 1:00 PM ET.",
+  "as_of": "2026-12-03",
+  "intro": "The Debtors ran the auction on Nov 5, 2026 (virtual, via Zoom) and filed the Notice of Auction Results on Nov 6. Since then: the court approved the Noble IQ sale to Briggs Management Partners, LLC on Nov 14 (Docket #478), at reduced cash of $6,230,147.90, and the Nov 16 sale hearing was no longer needed for that sale. On Nov 24 the Debtors named winners for five more groups of assets that were bid outside the auction (Docket #506), worth $8.33 million in cash. The other three Nov 5 buyers (WG Henschen, Peerless, Booth.com) and the five Nov 24 buyers have no sale order on the docket as of Dec 2. The Briggs deal must close by Dec 17, 2026 under the cash collateral milestones (Docket #481). Bidders are named in the notices; who stands behind them is not stated, with one exception noted below.",
   "auction": {
     "auction_date": "2026-11-05",
     "notice_docket": "437",
     "notice_filed": "2026-11-06",
     "sale_hearing": "2026-11-16 1:00 PM ET (Wilmington, in person)",
     "objection_deadline": "2026-11-09 4:00 PM ET (passed)",
-    "status": "Winning bids selected; sale NOT yet approved by the court"
+    "status": "Briggs sale APPROVED Nov 14 (Docket #478); closing pending. Other winning bids: no sale order yet.",
+    "approval_text": "Briggs sale approved Nov 14 (order entered; Nov 16 hearing not needed for it). Eight other buyers: orders not yet filed.",
+    "cite_dockets": "437, 459, 460, 478, 506, 507"
   },
   "totals": {
-    "winning_cash_usd": 9351585.31,
-    "deal_count": 4,
-    "note": "Sum of the cash in the four winning bids (6,284,541 + 2,387,000 + 280,044.31 + 400,000). Excludes liabilities the Noble IQ buyer assumes and the backup bid. Compare with roughly $255.6M of secured debt (see Outlook tab)."
+    "winning_cash_usd": 17631228.74,
+    "deal_count": 9,
+    "note": "Cash in the nine winning bids: Briggs $6,230,147.90 as approved (Docket #478; was $6,284,451 in the APA) + WG Henschen $2,387,000 + Peerless $280,044.31 + Booth.com $400,000 + Wright Tool $1,724,386.82 + Proponent Defense $5,856,285.30 + DarkPulse $451,560.11 + RBA $51,804.30 + Connect Distributors $250,000. Only the Briggs sale is court-approved. Excludes liabilities Briggs assumes (including up to $1,000,000 of Thermo Fisher cure costs) and the backup bid. Compare with roughly $255.6M of secured debt (see Outlook tab). The Notice of Auction Results printed the Briggs cash as $6,284,541; the APA and the banker's declaration say $6,284,451."
   },
   "deals": [
     {
       "asset": "Noble IQ business",
-      "unit_note": "Smallest segment (about $15M of 2025 revenue): training, technical, calibration and repair services",
+      "unit_note": "Smallest segment (about $15M of 2025 revenue): training, technical, calibration and repair services. The APA also transfers the Noble IQ, NobleIQ and KDA names, product names (HazMatIQ, ReadiTrak, TACOPS, PROTECT and others), the domains nobleiq.com, kdanalytical.com and readitrak.com, equipment, inventory, receivables and an Alexandria, VA lease. Briggs may offer jobs to Noble IQ staff.",
       "buyer": "Briggs Management Partners, LLC",
-      "role": "Successful bidder",
-      "bid": "$6,284,541 cash at closing, plus assumption of certain liabilities (accounts payable and cure costs on \"designated contracts\", if any cure costs exist)",
-      "cash_usd": 6284541,
+      "role": "Successful bidder. SALE APPROVED Nov 14, 2026 (Docket #478).",
+      "bid": "$6,230,147.90 cash as approved (APA price $6,284,451, cut after certain assets were removed in the order), plus assumed liabilities and cure costs (Thermo Fisher $1,000,000, of which $250,000 at closing)",
+      "cash_usd": 6230147.9,
       "backup": {
         "buyer": "Forward Readiness, LLC",
-        "bid": "$5,634,451 cash + $500,000 contingent consideration + assumption of liabilities including cure costs on designated contracts",
-        "note": "Headline value $6,134,451, so the winner's bid beat it by $150,090. The notice's table prints \"Forward Readiness, LLC\"; some later filings (including Docket #443) write \"IQ Forward Readiness, LLC\"."
+        "bid": "$6,134,451 in total: $5,634,451 cash + $500,000 contingent on novation of certain designated contracts, plus assumed liabilities",
+        "note": "A third qualified bidder, Hale Capital Partners LLC, also took part in the auction (Docket #459). Forward Readiness principal Robert McWilliams was previously President and CEO of Debtor Federal Resources Supply Company; the banker says no bidder is an insider (Docket #459, #507). Some filings write the backup bidder as \"IQ Forward Readiness, LLC\"."
       },
       "gov_flag": "warning",
-      "gov_label": "Possible: only through government novation",
-      "gov_detail": "The Noble IQ business works with federal customers. On the Debtors' cure schedule, K.D. Analytical Consulting, LLC (the Debtor that runs the KDA technical-services side of Noble IQ) lists entries for the Air Force, the Army (ACC-APG), NAVSUP in Sigonella, the Secret Service and Argonne National Laboratory. No GSA-labeled entries appear under that entity. The notice does not say which contracts Briggs is buying (\"designated contracts\" are not yet listed), and the US has stated it has not consented to any transfer of a federal contract.",
-      "docket": "437, 443"
+      "gov_label": "Listed in the deal, but each federal contract needs the agency's written consent",
+      "gov_detail": "The APA's assigned-contract schedule (Schedule 1.1(a), about 55 entries) names many federal awards: two GSA-labeled instruments (47QFNA25D0014 \"COTS MOD CONTRACT\" and GS07F016DA \"TSSI GSA CONTRACT FOR TACOPS BAG\"), several U.S. Department of State awards, DTRA, FBI, FEMA, Coast Guard, Secret Service, Pentagon Force Protection, a U.S. Army IDIQ (JE-CLaSS II) and Naval Surface Warfare Center Indian Head contracts, plus state, city and commercial customers. But the sale order says no federal contract is assigned without the agency's written consent (para. 26), and closing does not depend on any of them transferring. Federal receivables stay with the Debtors, who remit collections to Briggs. Several entries are conditional on rebids or on final designation.",
+      "docket": "460, 478, 455"
     },
     {
       "asset": "Certain of the Debtors' FSG inventory",
       "unit_note": "Goods only. The notice does not itemize which inventory or why it was wanted.",
       "buyer": "S & B, Inc. dba WG Henschen",
-      "role": "Successful bidder",
+      "role": "Successful bidder. No sale order filed yet.",
       "bid": "$2,387,000 cash",
       "cash_usd": 2387000,
       "backup": null,
       "gov_flag": "neutral",
       "gov_label": "None indicated",
-      "gov_detail": "An inventory purchase; the notice mentions no contracts. The US notes that goods to which the government holds title are not estate property and cannot be sold (Docket #443, para. 15).",
-      "docket": "437"
+      "gov_detail": "An inventory purchase; the Debtors say it involves no contract assignment (Docket #455). The US notes that goods to which the government holds title are not estate property and cannot be sold (Docket #443, para. 15).",
+      "docket": "437, 455, 459"
     },
     {
       "asset": "Certain of the Debtors' FSG inventory",
-      "unit_note": "Goods only. The notice does not itemize which inventory or why it was wanted.",
+      "unit_note": "Goods only; additional FSG inventory not covered by the WG Henschen bid.",
       "buyer": "Peerless Aerospace LLC",
-      "role": "Successful bidder",
+      "role": "Successful bidder. No sale order filed yet.",
       "bid": "$280,044.31 cash",
       "cash_usd": 280044.31,
       "backup": null,
       "gov_flag": "neutral",
       "gov_label": "None indicated",
-      "gov_detail": "An inventory purchase; the notice mentions no contracts.",
-      "docket": "437"
+      "gov_detail": "An inventory purchase; no contracts involved.",
+      "docket": "437, 459"
     },
     {
       "asset": "Web domain (www.noble.com)",
-      "unit_note": "The domain only. Noble IQ's own web pages currently live on this domain.",
+      "unit_note": "The domain only. The APA's domain list for Briggs covers nobleiq.com, kdanalytical.com and readitrak.com, not noble.com.",
       "buyer": "Booth.com, LTD",
-      "role": "Successful bidder",
+      "role": "Successful bidder. No sale order filed yet.",
       "bid": "$400,000 cash",
       "cash_usd": 400000,
       "backup": null,
       "gov_flag": "neutral",
       "gov_label": "None",
       "gov_detail": "A domain name; no contracts involved.",
-      "docket": "437"
+      "docket": "437, 459"
+    },
+    {
+      "asset": "Certain executory contracts and inventory",
+      "unit_note": "Which contracts and which inventory are not identified in the notice. Bid outside the auction; no backup bid.",
+      "buyer": "Wright Tool Company, LLC",
+      "role": "Successful bidder named Nov 24 (Docket #506). Sale order not yet filed.",
+      "bid": "$1,724,386.82 cash",
+      "cash_usd": 1724386.82,
+      "backup": null,
+      "gov_flag": "warning",
+      "gov_label": "Unknown: contracts not identified",
+      "gov_detail": "The notice says \"certain executory contracts\" without listing them. Any federal contract would again need the agency's written consent. Robert McWilliams, a Forward Readiness principal and former CEO of Debtor Federal Resources Supply Company, is also a principal of Wright Tool (Docket #507).",
+      "docket": "506, 507"
+    },
+    {
+      "asset": "Certain inventory",
+      "unit_note": "Bid outside the auction; no backup bid.",
+      "buyer": "HC Merchandisers, Inc. (d/b/a Proponent Defense)",
+      "role": "Successful bidder named Nov 24. Sale order not yet filed.",
+      "bid": "$5,856,285.30 cash",
+      "cash_usd": 5856285.3,
+      "backup": null,
+      "gov_flag": "neutral",
+      "gov_label": "None indicated",
+      "gov_detail": "Inventory only, and the largest single cash bid so far apart from Briggs.",
+      "docket": "506, 507"
+    },
+    {
+      "asset": "Certain executory contracts and inventory",
+      "unit_note": "Contracts and inventory not identified. Bid outside the auction; no backup bid.",
+      "buyer": "DarkPulse, Inc.",
+      "role": "Successful bidder named Nov 24. Sale order not yet filed.",
+      "bid": "$451,560.11 cash",
+      "cash_usd": 451560.11,
+      "backup": null,
+      "gov_flag": "warning",
+      "gov_label": "Unknown: contracts not identified",
+      "gov_detail": "\"Certain executory contracts\" are not listed in the notice; federal ones would need agency consent.",
+      "docket": "506, 507"
+    },
+    {
+      "asset": "Certain inventory",
+      "unit_note": "Bid outside the auction; no backup bid.",
+      "buyer": "RBA, LLC",
+      "role": "Successful bidder named Nov 24. Sale order not yet filed.",
+      "bid": "$51,804.30 cash",
+      "cash_usd": 51804.3,
+      "backup": null,
+      "gov_flag": "neutral",
+      "gov_label": "None indicated",
+      "gov_detail": "Inventory only.",
+      "docket": "506, 507"
+    },
+    {
+      "asset": "Certain executory contracts",
+      "unit_note": "Contracts only, not identified in the notice. Bid outside the auction; no backup bid.",
+      "buyer": "Leider Enterprises Inc. (d/b/a Connect Distributors)",
+      "role": "Successful bidder named Nov 24. Sale order not yet filed.",
+      "bid": "$250,000 cash",
+      "cash_usd": 250000,
+      "backup": null,
+      "gov_flag": "warning",
+      "gov_label": "Unknown: contracts not identified",
+      "gov_detail": "A contracts-only purchase. Which contracts (and whether any are federal) is not stated; federal ones would need agency consent.",
+      "docket": "506, 507"
     }
   ],
   "gov_rules": {
-    "headline": "No buyer gets a federal contract automatically.",
+    "headline": "No buyer gets a federal contract automatically, and the sale order says so.",
     "points": [
-      "Under 11 U.S.C. 365(c)(1) and the Anti-Assignment Act (41 U.S.C. 6305), the US says no federal contract may be assumed or assigned without its written consent, and it has not given consent (Docket #297 and #443).",
-      "Consent comes through the FAR novation process, decided by each contracting officer, and the US says it generally happens after the sale closes (Docket #297, para. 16).",
-      "The US asked that any sale order make no finding on adequate assurance for federal contracts, set no cure amounts for them, and preserve the government's setoff and recoupment rights (Docket #443).",
-      "The cure schedule (Docket #252-1) lists 147 entries labeled \"Government Contract\", 123 of which appear to name a federal agency, mostly without contract numbers. It is a list of possible assumptions, not of contracts actually being sold.",
-      "Company-wide, the Debtors held more than 100 multi-award IDIQ contracts and 12 single-award IDIQ contracts (Docket #15, as cited in #443). The filings do not say whether any GSA-labeled entry is a Multiple Award Schedule contract, a blanket purchase agreement or an order."
+      "Sale order, para. 26 (Docket #478): no federal contract is assumed or assigned to Briggs without the agency's written consent, and federal receivables stay with the Debtors, who pass collections on to Briggs. Para. 43 preserves the United States' rights, including setoff and recoupment.",
+      "The Debtors told the court the Briggs APA \"does contemplate\" assignment or novation of some federal contracts after the order, but that closing does not depend on it and the price does not change if a contract does not transfer (Docket #455).",
+      "The rule behind this: 11 U.S.C. 365(c)(1) and the Anti-Assignment Act (41 U.S.C. 6305). Consent comes through FAR novation, decided by each contracting officer, which the US says generally happens after closing (Docket #297, para. 16). The US also says cure amounts do not bind it (Docket #443).",
+      "The Briggs assigned-contract schedule includes two GSA-labeled instruments and many agency awards, but the filings do not say which are Multiple Award Schedule contracts, BPAs or task orders. By federal contract-number format, several (for example 47QFNA25D0014, W911SR23D0037, N0017424D0006) look like indefinite-delivery (IDIQ) vehicles and GS07F016DA looks like a GSA Schedule contract. That reading is ours, not the filings'.",
+      "The cure schedule (Docket #252-1) lists 147 entries labeled \"Government Contract\", 123 of which appear to name a federal agency. It is a list of possible assumptions, not of contracts actually sold. Company-wide, the Debtors held more than 100 multi-award IDIQ contracts and 12 single-award IDIQ contracts (Docket #15)."
     ]
   },
   "by_unit": [
     {
       "unit": "Noble IQ",
-      "status": "SOLD (pending approval)",
+      "status": "SOLD (approved Nov 14; closing pending)",
       "sold_to": "Briggs Management Partners, LLC (backup: Forward Readiness, LLC)",
-      "cure_schedule": "K.D. Analytical Consulting, LLC: about 6 entries labeled \"Government Contract\" (Air Force, Army ACC-APG, NAVSUP Sigonella, Secret Service x2, and one facilities contractor) and a few distribution-type entries (including Argonne National Laboratory and an Air Force entry that carries a contract-style number). No GSA-labeled entries.",
+      "cure_schedule": "Briggs' APA lists about 55 assigned contracts: GSA-labeled 47QFNA25D0014 (COTS MOD CONTRACT) and GS07F016DA (TSSI GSA contract for TACOPS bag); six U.S. Department of State awards (one a Nonproliferation & Disarmament Fund instrument); DTRA; FBI (two); FEMA; Coast Guard; Secret Service; Pentagon Force Protection; Seymour Johnson AFB; an Army IDIQ (W911SR23D0037); NSWC Indian Head (one order plus a conditional master contract); a DEA training subcontract (the DEA prime award is not transferred); Bering Straits subcontract and task-order rights; plus state, transit, airport and commercial customers.",
       "gov_flag": "warning",
-      "gov_label": "Possible (novation)",
-      "note": "Also a subcontract-style Basic Ordering Agreement with Bering Straits Professional Services (Docket #446) that is not on the cure schedule; that party served a notice of intent to terminate for cause on Oct 27. Which entity holds Noble IQ's training and HazmatIQ work is not stated in the filings."
+      "gov_label": "Yes, but only with each agency's consent",
+      "note": "This corrects our earlier reading of the cure schedule, which showed no GSA entries under K.D. Analytical Consulting: the two GSA-labeled instruments in the APA sit under other Debtor names (COTS Solutions and Tactical & Survival Specialties). Some entries are conditional on rebids (Battelle, JPMorgan Chase, MTA) or final designation. Bering Straits served a notice of intent to terminate for cause on Oct 27 (Docket #446); the sale order reserves its rights."
     },
     {
       "unit": "Defense & Federal Solutions (DFS)",
-      "status": "NOT SOLD",
-      "sold_to": "No bid announced",
-      "cure_schedule": "GSA-labeled entries (about 19 by our read of the PDF) sit under Noble Supply & Logistics (about 13), Federal Resources Supply Company (3) and Tactical & Survival Specialties (3), including GSA Federal Acquisition Service, GSA General Products Acquisition Center, and GSA regional offices; one entry carries a number (7QSBPA-D6). Also DLA Aviation, DLA Land & Maritime (the US counts ten identical entries), DHS, DEA, DTRA and State.",
+      "status": "NOT SOLD as a business; some inventory and contracts may be going to the Nov 24 buyers",
+      "sold_to": "No buyer for the business. Wright Tool, DarkPulse and Connect Distributors bought unnamed contracts; which business those belong to is not stated.",
+      "cure_schedule": "GSA-labeled entries (about 19 by our read of the PDF) sit under Noble Supply & Logistics (about 13), Federal Resources Supply Company (3) and Tactical & Survival Specialties (3), including GSA Federal Acquisition Service, GSA General Products Acquisition Center, and GSA regional offices. Also DLA Aviation, DLA Land & Maritime, DHS, DEA, DTRA and State.",
       "gov_flag": "serious",
-      "gov_label": "Has GSA / IDIQ: no buyer",
+      "gov_label": "Has GSA / IDIQ: no buyer for the business",
       "note": "DFS is the bulk of the multi-award IDIQ base and the largest segment ($674M of 2025 revenue). The SOE contract (about $630M in 2025) had about $400M of orders terminated Aug 27, and the court let DLA terminate about 21,000 delivery orders (Docket #434). The filings do not map each Debtor entity to a segment, so the entity breakdown above is by Debtor, not by segment."
     },
     {
@@ -123,9 +190,9 @@
   "remaining": [
     {
       "piece": "Defense & Federal Solutions (DFS) business",
-      "detail": "Largest segment ($674M of 2025 revenue). No qualified bid announced.",
+      "detail": "Largest segment ($674M of 2025 revenue). No qualified bid for the business as a whole. Piecemeal buyers have taken some inventory and some unnamed contracts.",
       "gov": "Yes: GSA-labeled and DLA/agency IDIQ entries sit with this part of the business. Transfer would need novation.",
-      "docket": "437, 252, 297"
+      "docket": "437, 506, 252, 297"
     },
     {
       "piece": "Supply Chain Services (SCS) business",
@@ -141,35 +208,37 @@
     },
     {
       "piece": "Remaining inventory",
-      "detail": "The lead debtor carried about $61.3M of net inventory at Aug 31 (book value; not what it would sell for). Only $2.67M of cash for two inventory lots has been announced. Goods to which the government holds title cannot be sold.",
+      "detail": "The lead debtor carried $56.3M of net inventory at Oct 31 (book value, down from about $61.3M at Aug 31; not what it would sell for). Announced cash: $8.58M for inventory-only lots (WG Henschen, Peerless, Proponent Defense, RBA) plus $2.18M for two lots that bundle inventory and contracts (Wright Tool, DarkPulse). Goods to which the government holds title cannot be sold.",
       "gov": "No contracts attach to goods, but some stock was bought for DLA demand plans.",
-      "docket": "156, 437, 443"
+      "docket": "492, 506, 156, 443"
     },
     {
       "piece": "Accounts receivable",
-      "detail": "The lead debtor carried about $64.6M of net receivables at Aug 31 (book value). The cash-collateral budget treats these as collections; the Debtors can also sell them. The court ordered DLA to pay $8,458,217.45 for completed deliveries (Docket #445).",
-      "gov": "Receivables owed by federal agencies are subject to the government's claimed setoff rights.",
-      "docket": "156, 445"
+      "detail": "The lead debtor carried about $64.6M of net receivables at Aug 31 (book value). Noble IQ receivables go to Briggs (the APA lists open balances as of Oct 23, 2026, mostly Bering Straits). The cash-collateral budget treats the rest as collections. The court ordered DLA to pay $8,458,217.45 for completed deliveries (Docket #445).",
+      "gov": "Receivables owed by federal agencies are subject to the government's claimed setoff rights, and the sale order makes the Debtors collect federal receivables and remit Briggs' share.",
+      "docket": "156, 445, 460, 478"
     },
     {
       "piece": "Leases, software and other assets",
-      "detail": "Boston HQ, Olive Branch and Holly Springs warehouses and a Pax River lease are on the cure schedule; Oracle (NetSuite) says its licenses cannot be assigned without its consent (Docket #447). About $3.5M of net fixed assets at Aug 31.",
+      "detail": "Boston HQ, Olive Branch and Holly Springs warehouses and a Pax River lease are on the cure schedule; Oracle (NetSuite) says its licenses cannot be assigned without its consent (Docket #447). The Debtors have been rejecting leases (Docket #470 granted Nov 13; #515 is a new omnibus rejection motion). About $3.5M of net fixed assets at Aug 31.",
       "gov": "None.",
-      "docket": "252, 447, 156"
+      "docket": "252, 447, 470, 515, 156"
     },
     {
       "piece": "Bids the Debtors chose not to qualify",
-      "detail": "The Debtors received \"additional expressions of interest and Bids regarding certain assets not otherwise subject to the Successful Bids\", did not qualify them \"at this time\", and reserved the right to qualify them later and run another auction. The notice gives no detail and no date.",
+      "detail": "Resolved in part: the five Nov 24 winners (Docket #506) came from this pool of bids made outside the auction. The Debtors say they remain in contact with other bidders and reserve the right to pursue more transactions in consultation with the Consultation Parties (Docket #459).",
       "gov": "Unknown.",
-      "docket": "437"
+      "docket": "437, 459, 506"
     }
   ],
-  "not_auctioned": "Not part of this sale process: the estate's claims against the government (about $86M FSG-53 Contract Disputes Act claim; a $400M+ SOE termination claim the bankruptcy court said it cannot decide) and any preference actions on the 90-day vendor payments.",
+  "not_auctioned": "Not part of this sale process: the estate's claims against the government (about $86M FSG-53 Contract Disputes Act claim; a $400M+ SOE termination claim the bankruptcy court said it cannot decide) and any preference actions on the 90-day vendor payments. The deadline to remove lawsuits into the bankruptcy court was extended to March 29, 2027 (Docket #522).",
   "open_items": [
-    "No asset purchase agreement, designated-contract list, or proposed sale order had been filed as of the Nov 9 objections or on the Nov 10 docket.",
-    "Sale-related objections filed Nov 9 are limited reservations of rights, not opposition to the sale: the United States (Docket #443), Rae Systems/Honeywell (#441), Bering Straits Professional Services (#446) and Oracle (#447).",
-    "Sale Hearing Nov 16, 2026 at 1:00 PM ET. Combined disclosure statement and plan of liquidation due Nov 14. Next omnibus hearing Dec 17, 2026.",
-    "Bidder names are as printed in Docket #437. The filings say nothing about who is behind them."
+    "Briggs closing: the cash collateral order requires a closing by Dec 17, 2026 (Docket #481). The APA lets either side walk away if it has not closed 90 days after the petition date (Nov 28), with the Debtors able to extend 30 days (Docket #460). Closing also needs a transition services agreement.",
+    "No sale order or proposed order has been filed yet for WG Henschen, Peerless, Booth.com or the five Nov 24 buyers. For the Nov 24 buyers, objections are due 14 days after notice of a proposed order is filed (Docket #506).",
+    "The Nov 24 notice does not say which contracts Wright Tool, DarkPulse and Connect Distributors are buying, so whether any are federal is unknown.",
+    "Combined disclosure statement and plan: the Nov 14 deadline is no longer in the milestones (listed as \"Reserved\" in Docket #481), and no plan has been filed through Docket #524.",
+    "Dec 17, 2026: omnibus hearing and the deadline for the final cash collateral order.",
+    "Bidder names are as printed in the notices. The filings say nothing about who is behind them, except that Forward Readiness and Wright Tool share a principal who formerly ran Debtor Federal Resources Supply Company (Docket #459, #507)."
   ],
-  "sources_note": "Built from Docket #437 (results), #443 and #297 (US objections), #252-1 (cure schedule), #446, #447, #441, #15 (First Day Declaration), #156 (lead debtor operating report), #325/#434 (DLA stay relief), #383 and #445. The entity-by-agency counts from the cure schedule are our reading of the PDF text and may be off by a few entries."
+  "sources_note": "Built from Docket #437 (results), #455 (reply), #459 and #507 (banker declarations), #460 (APA and proposed order), #478 (sale order), #481 (fourth interim cash collateral order), #492 (October operating report), #506 (Nov 24 notice), #443 and #297 (US objections), #252-1 (cure schedule), #446, #447, #441, #15 (First Day Declaration), #156 (lead debtor operating report), #325/#434 (DLA stay relief), #383 and #445. The entity-by-agency counts from the cure schedule and the contract-type readings from contract numbers are our reading and may be off by a few entries."
 }
