@@ -1679,5 +1679,41 @@
         "event": "Deadline to file notices of removal (extended)"
       }
     ]
+  },
+  {
+    "as_of": "2026-12-04",
+    "indicator": "negative",
+    "indicator_label": "Quiet week before the Dec 17 deadlines; a new $16.9M cure dispute surfaces",
+    "summary": "Only three filings since Dec 2 (Docket #525 to #527). The one with substance is a cure objection from Mountain Horse, LLC, a supplier on two of Noble's DLA contracts, which says it is owed $16,893,367.56 for unpaid pre-bankruptcy shipments, more than double the $7,075,181.43 the Debtors scheduled (Docket #525). That gap only matters if a buyer takes Mountain Horse's contracts; no filing says one will. Nothing new has been filed on the Briggs closing, sale orders for the other eight named buyers, the final cash collateral order or a plan, all of which point to the Dec 17 hearing.",
+    "positive_signals": [
+      "The Noble IQ business now has a court-approved buyer, with a binding backup bid behind it",
+      "Eight other buyers have been named, bringing announced cash to about $17.6M",
+      "Lead debtor ended October with $10.6M of cash; receipts ($7.6M) slightly exceeded disbursements ($7.2M)",
+      "Objections to the Briggs sale were resolved without a contested hearing"
+    ],
+    "risk_signals": [
+      "A supplier on Noble's DLA contracts claims a $16.9M cure, $9.8M more than the Debtors scheduled (Docket #525)",
+      "Defense & Federal Solutions, Supply Chain Services and Noble International still have no buyer for the business",
+      "Announced sale cash is a small fraction of the roughly $255.6M secured debt, so little is likely to reach unsecured creditors",
+      "No plan or disclosure statement has been filed and the lender milestone for it has been dropped",
+      "The Briggs sale must close by Dec 17; no federal contract transfers to Briggs without each agency's consent",
+      "Five Nov 24 sales do not identify which contracts are being sold, and no sale orders have been filed for them or for WG Henschen, Peerless or Booth.com",
+      "A principal of the Noble IQ backup bidder (a former CEO of a Debtor) is also a principal of Wright Tool; the banker says no bidder is an insider",
+      "Headcount at the lead debtor fell to 99 in October (272 at filing), a sign the operating business is being wound down"
+    ],
+    "watch_next": [
+      {
+        "date": "2026-12-17",
+        "event": "Closing deadline for the Briggs sale; Final Order deadline on cash collateral; omnibus hearing"
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Whether the Debtors answer the Mountain Horse cure objection or drop its contracts from any sale"
+      },
+      {
+        "date": "2027-03-29",
+        "event": "Deadline to file notices of removal (extended)"
+      }
+    ]
   }
 ]

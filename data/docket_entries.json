@@ -8097,5 +8097,54 @@
     "topic": null,
     "topic_label": null,
     "pdf_url": "https://veritaglobal.net/noble/document/2611369261202000000000006"
+  },
+  {
+    "docket_no": "0525",
+    "pdf_href": "/noble/document/2611369261203000000000003",
+    "title": "Objection of Mountain Horse, LLC to Notice of Cure Costs and Potential Assumption and Assignment of Executory Contracts and Unexpired Leases in Connection with Sale of Substantially All Assets (Filed by Mountain Horse, LLC d/b/a Mountain Horse Solutions)",
+    "date_filed": "12/3/2026",
+    "date_filed_iso": "2026-12-03",
+    "related": [
+      "252"
+    ],
+    "source_list": "main",
+    "category": "Sale Process",
+    "substantive": true,
+    "summary": "Mountain Horse, LLC (Mountain Horse Solutions), a veteran-owned supplier that shipped goods to Noble for its Defense Logistics Agency contracts SPE8EJ-21-D-0022 and SPE8EH-24-D-0003, objects to the cure amount the Debtors listed for its contracts. The Debtors' cure notice (Docket #252) lists $7,075,181.43 for a distribution agreement with Noble Supply & Logistics and no amount for a government contract with Federal Resources Supply Company; Mountain Horse says it is owed $16,893,367.56 for unpaid pre-bankruptcy shipments (its Proof of Claim No. 628). It suspects the Debtors' figure is reduced by setoffs they have not explained, and asks that any buyer taking its contracts pay the full $16.9M, less only setoffs the Debtors actually prove. Its objection deadline had been extended by agreement to Dec 4, 2026.",
+    "topic": null,
+    "topic_label": null,
+    "pdf_url": "https://veritaglobal.net/noble/document/2611369261203000000000003"
+  },
+  {
+    "docket_no": "0526",
+    "pdf_href": "/noble/document/2611369261203000000000004",
+    "title": "Notice of Appearance and Request for Notice by Baker & Hostetler LLP on Behalf of Mountain Horse, LLC d/b/a Mountain Horse Solutions",
+    "date_filed": "12/3/2026",
+    "date_filed_iso": "2026-12-03",
+    "related": [],
+    "source_list": "main",
+    "category": "Routine",
+    "substantive": false,
+    "summary": "Routine notice of appearance; no new substance.",
+    "topic": null,
+    "topic_label": null,
+    "pdf_url": "https://veritaglobal.net/noble/document/2611369261203000000000004"
+  },
+  {
+    "docket_no": "0527",
+    "pdf_href": "/noble/document/2611369261203000000000005",
+    "title": "Certificate of Service re Order Enlarging the Period Within Which the Debtors May Remove Actions",
+    "date_filed": "12/3/2026",
+    "date_filed_iso": "2026-12-03",
+    "related": [
+      "522"
+    ],
+    "source_list": "main",
+    "category": "Routine",
+    "substantive": false,
+    "summary": "Routine certificate of service; no new substance.",
+    "topic": null,
+    "topic_label": null,
+    "pdf_url": "https://veritaglobal.net/noble/document/2611369261203000000000005"
   }
 ]

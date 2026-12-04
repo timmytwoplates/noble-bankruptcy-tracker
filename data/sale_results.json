@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "intro": "The Debtors ran the auction on Nov 5, 2026 (virtual, via Zoom) and filed the Notice of Auction Results on Nov 6. Since then: the court approved the Noble IQ sale to Briggs Management Partners, LLC on Nov 14 (Docket #478), at reduced cash of $6,230,147.90, and the Nov 16 sale hearing was no longer needed for that sale. On Nov 24 the Debtors named winners for five more groups of assets that were bid outside the auction (Docket #506), worth $8.33 million in cash. The other three Nov 5 buyers (WG Henschen, Peerless, Booth.com) and the five Nov 24 buyers have no sale order on the docket as of Dec 2. The Briggs deal must close by Dec 17, 2026 under the cash collateral milestones (Docket #481). Bidders are named in the notices; who stands behind them is not stated, with one exception noted below.",
   "auction": {
     "auction_date": "2026-11-05",
@@ -235,8 +235,9 @@
   "open_items": [
     "Briggs closing: the cash collateral order requires a closing by Dec 17, 2026 (Docket #481). The APA lets either side walk away if it has not closed 90 days after the petition date (Nov 28), with the Debtors able to extend 30 days (Docket #460). Closing also needs a transition services agreement.",
     "No sale order or proposed order has been filed yet for WG Henschen, Peerless, Booth.com or the five Nov 24 buyers. For the Nov 24 buyers, objections are due 14 days after notice of a proposed order is filed (Docket #506).",
+    "Cure dispute: Mountain Horse, LLC says it is owed $16,893,367.56 on its DLA-related supply contracts, against the $7,075,181.43 the Debtors scheduled, and wants the full amount paid before any buyer takes its contracts (Docket #525). The Debtors have not responded yet, and no notice says any buyer is taking these contracts.",
     "The Nov 24 notice does not say which contracts Wright Tool, DarkPulse and Connect Distributors are buying, so whether any are federal is unknown.",
-    "Combined disclosure statement and plan: the Nov 14 deadline is no longer in the milestones (listed as \"Reserved\" in Docket #481), and no plan has been filed through Docket #524.",
+    "Combined disclosure statement and plan: the Nov 14 deadline is no longer in the milestones (listed as \"Reserved\" in Docket #481), and no plan has been filed through Docket #527.",
     "Dec 17, 2026: omnibus hearing and the deadline for the final cash collateral order.",
     "Bidder names are as printed in the notices. The filings say nothing about who is behind them, except that Forward Readiness and Wright Tool share a principal who formerly ran Debtor Federal Resources Supply Company (Docket #459, #507)."
   ],
