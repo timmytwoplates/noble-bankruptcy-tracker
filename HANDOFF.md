@@ -7,19 +7,20 @@ A public, plain-English tracker for the Noble Supply & Logistics, LLC, et al. Ch
 - Repo: https://github.com/timmytwoplates/noble-bankruptcy-tracker
 - Docket source: https://veritaglobal.net/noble/document/list/6618 (public, no login)
 
-## 2. Current status (2026-12-04)
-- Docket loaded through #527 (Dec 3), with summaries for every entry.
+## 2. Current status (2026-12-08)
+- Docket loaded through #539 (Dec 7), with summaries for every entry.
+- Dec 7 filings were all professional fees: Cole Schotz's first interim application asks for $3,589,583.50 in fees plus $49,604.59 in expenses (Docket #538); its November bill is $917,030.50 (#537). Objections due Dec 28; interim fee hearing Jan 21, 2027 at 10:00 a.m. (added to the calendar).
 - New Dec 3: Mountain Horse, LLC cure objection (Docket #525) claims $16,893,367.56 versus $7,075,181.43 scheduled on its DLA-related supply contracts; no Debtor response yet.
 - Court approved the Noble IQ sale to Briggs Management Partners, LLC on Nov 14 (Docket #478) at $6,230,147.90 cash. Federal contracts need each agency's written consent (para. 26); the sale must close by Dec 17 (Docket #481).
 - Nov 24 notice (#506) named five more winners ($8.33M). WG Henschen, Peerless, Booth.com and those five have no sale order on the docket yet.
 - October operating reports parsed for the lead debtor, K.D. Analytical and Noble.com only (8 blank-form entities not parsed).
-- Published as artifact version 1796399821-5371.
+- Published as artifact version 1796731600-d5c8.
 
 ## 3. Next steps
 - Watch for sale notices and proposed orders for the eight unapproved buyers; update `data/sale_results.json` (`deals`, `open_items`) and identify which contracts Wright Tool, DarkPulse and Connect Distributors bought.
 - Dec 17: final cash collateral hearing and order, Briggs closing deadline, omnibus hearing. Dec 10 is the reported final-order objection deadline (verify against Docket #481).
-- Watch for a Debtor reply or settlement on the Mountain Horse cure objection (#525), and whether any buyer is taking its contracts.
-- No plan or disclosure statement filed through #527; the lender milestone is "Reserved".
+- Watch for a Debtor reply or settlement on the Mountain Horse cure objection (#525; its Baker & Hostetler counsel moved pro hac vice at #535 and #536), and whether any buyer is taking its contracts.
+- No plan or disclosure statement filed through #539; the lender milestone is "Reserved".
 - Outcome of the District Court stay of the ~$8.46M DLA payment (Committee reservation, Docket #456) is not in the bankruptcy docket.
 - Parse the other eight October MORs if they stop being blank.
 
@@ -53,6 +54,7 @@ A public, plain-English tracker for the Noble Supply & Logistics, LLC, et al. Ch
 - #516 (Independent Suppliers Group letter) is a scan with no text layer.
 
 ## 8. Change log
+- 2026-12-08: Scheduled run. Added #528 to #539 (Dec 7 fee applications, certificates of no objection, Mountain Horse pro hac vice motions) and calendar entries for the Dec 28 fee objection deadline and the Jan 21, 2027 interim fee hearing. No health entry (nothing material changed). Published artifact 1796731600-d5c8.
 - 2026-12-04: Scheduled run. Added #525 to #527 (Mountain Horse cure objection, appearance, certificate of service), a sale open item and a health entry. Published artifact 1796399821-5371.
 - 2026-12-03: Catch-up through #524. Merged the Action's docket refresh and the routine's Nov 12 to 24 health entries. Updated sale results (approved Briggs sale, APA contract schedule, five Nov 24 buyers, third bidder), milestones, calendar, DLA stay note, October MORs, creditor note. MOR picker now shows the month.
 - 2026-11-11: Added auction results and federal-contract section (`sale_results.json`, Sale Process tab). Merged the routine's Nov 11 update (docket through #453). Fixed the backup bidder name.

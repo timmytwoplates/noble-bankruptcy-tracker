@@ -633,7 +633,44 @@
           "pdf_url": "https://veritaglobal.net/noble/document/2611369261116000000000019"
         }
       ]
+    },
+    {
+      "date_iso": "2026-12-28",
+      "time_et": "4:00 p.m.",
+      "title": "Objection deadline: November monthly and first interim fee applications",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "Objections due to the Committee professionals' November fee applications (Docket #529, #530, #531), Cole Schotz's November and first interim applications (#537, #538) and Verita's first interim application (#539).",
+      "resources": [
+        {
+          "label": "Cole Schotz First Interim Fee Application",
+          "docket_no": "0538",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261207000000000013"
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-21",
+      "time_et": "10:00 a.m.",
+      "title": "Hearing: first interim fee applications",
+      "type": "hearing",
+      "status_override": null,
+      "location": "US Bankruptcy Court, 824 Market St., 5th Fl., Courtroom #5, Wilmington, Delaware",
+      "notes": "Hearing on the first interim fee applications of Cole Schotz ($3,589,583.50 in fees, Docket #538) and Verita Global ($21,368.80, Docket #539).",
+      "resources": [
+        {
+          "label": "Cole Schotz First Interim Fee Application",
+          "docket_no": "0538",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261207000000000013"
+        },
+        {
+          "label": "Verita First Interim Fee Application",
+          "docket_no": "0539",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261207000000000014"
+        }
+      ]
     }
   ],
-  "as_of": "2026-12-03"
+  "as_of": "2026-12-08"
 }
