@@ -575,14 +575,19 @@
       "time_et": "1:00 PM",
       "title": "Omnibus Hearing",
       "type": "hearing",
-      "status_override": null,
+      "status_override": "cancelled",
       "location": "US Bankruptcy Court, 824 Market St., 5th Fl., Courtroom #5, Wilmington, Delaware (before Judge Goldblatt)",
-      "notes": "Next scheduled omnibus hearing, per the Order Scheduling Omnibus Hearing Date (Docket #444). The Fourth Interim Cash Collateral Order (Docket #481) requires the final cash collateral order by this date and the sale to be consummated by this date.",
+      "notes": "Next scheduled omnibus hearing, per the Order Scheduling Omnibus Hearing Date (Docket #444). The Fourth Interim Cash Collateral Order (Docket #481) requires the final cash collateral order by this date and the sale to be consummated by this date. CANCELLED: the Dec 15 agenda (Docket #564) lists the hearing as cancelled; its matters were resolved by orders entered without a hearing.",
       "resources": [
         {
           "label": "Order Scheduling Omnibus Hearing Date",
           "docket_no": "0444",
           "pdf_url": "https://veritaglobal.net/noble/document/2611369261109000000000012"
+        },
+        {
+          "label": "Agenda (hearing cancelled)",
+          "docket_no": "0564",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261215000000000002"
         }
       ]
     },
@@ -591,14 +596,24 @@
       "time_et": null,
       "title": "Milestones: final cash collateral order and closing of the approved Briggs sale",
       "type": "deadline",
-      "status_override": null,
+      "status_override": "passed",
       "location": null,
-      "notes": "Per the Fourth Interim Cash Collateral Order (Docket #481, Exhibit 2): (2) the Final Order must be entered by Dec 17, 2026; (3) the Debtors must consummate the sale approved at Docket #478 under an APA reasonably acceptable to the Prepetition Term Loan Agent by Dec 17, 2026.",
+      "notes": "Per the Fourth Interim Cash Collateral Order (Docket #481, Exhibit 2): (2) the Final Order must be entered by Dec 17, 2026; (3) the Debtors must consummate the sale approved at Docket #478 under an APA reasonably acceptable to the Prepetition Term Loan Agent by Dec 17, 2026. Both met: the Briggs sale closed Dec 11 (Docket #557) and the Final Order was entered Dec 16 (Docket #568).",
       "resources": [
         {
           "label": "Fourth Interim Cash Collateral Order (Exhibit 2, Milestones)",
           "docket_no": "0481",
           "pdf_url": "https://veritaglobal.net/noble/document/2611369261116000000000019"
+        },
+        {
+          "label": "Notice of Closing of Sale",
+          "docket_no": "0557",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261211000000000003"
+        },
+        {
+          "label": "Final Cash Collateral Order",
+          "docket_no": "0568",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261216000000000001"
         }
       ]
     },
@@ -620,17 +635,22 @@
     },
     {
       "date_iso": "2026-12-10",
-      "time_et": null,
+      "time_et": "4:00 p.m.",
       "title": "Objection deadline: final order on cash collateral",
       "type": "deadline",
-      "status_override": null,
+      "status_override": "passed",
       "location": null,
-      "notes": "Objection deadline for the final cash collateral order, ahead of the Dec 17 final hearing, as carried from the tracker's earlier review of the Fourth Interim Cash Collateral Order (Docket #481); confirm the date against that order.",
+      "notes": "Objection deadline for the final cash collateral order, set by the Fourth Interim Cash Collateral Order (Docket #481) and confirmed in the certification of counsel (Docket #563). The Debtors, the lenders' agents and the Committee then agreed a final order, entered Dec 16 (Docket #568).",
       "resources": [
         {
           "label": "Fourth Interim Cash Collateral Order",
           "docket_no": "0481",
           "pdf_url": "https://veritaglobal.net/noble/document/2611369261116000000000019"
+        },
+        {
+          "label": "Certification of counsel (confirms deadline)",
+          "docket_no": "0563",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261215000000000001"
         }
       ]
     },
@@ -657,7 +677,7 @@
       "type": "hearing",
       "status_override": null,
       "location": "US Bankruptcy Court, 824 Market St., 5th Fl., Courtroom #5, Wilmington, Delaware",
-      "notes": "Hearing on the first interim fee applications of Cole Schotz ($3,589,583.50 in fees, Docket #538) and Verita Global ($21,368.80, Docket #539).",
+      "notes": "Hearing on the first interim fee applications of Cole Schotz ($3,589,583.50 in fees, Docket #538) and Verita Global ($21,368.80, Docket #539). Also on for this hearing: the Committee professionals' first interim applications (Brown Rudnick $589,322.75, Docket #542; Morris James $295,352.50, #543; FTI $547,390.00, #544), Kirkland & Ellis's first interim application ($133,961.50, #546) and the Debtors' motion to extend the lease decision deadline to Mar 29, 2027 (#554).",
       "resources": [
         {
           "label": "Cole Schotz First Interim Fee Application",
@@ -668,9 +688,136 @@
           "label": "Verita First Interim Fee Application",
           "docket_no": "0539",
           "pdf_url": "https://veritaglobal.net/noble/document/2611369261207000000000014"
+        },
+        {
+          "label": "Brown Rudnick First Interim Fee Application",
+          "docket_no": "0542",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261208000000000005"
+        },
+        {
+          "label": "Motion to extend lease deadline",
+          "docket_no": "0554",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261210000000000002"
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-24",
+      "time_et": "4:00 p.m.",
+      "title": "Objection deadline: motion to extend the lease decision deadline",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "Objections due to the Debtors' motion to extend the deadline to assume or reject nonresidential real property leases from Dec 28, 2026 to Mar 29, 2027 (Docket #554). Hearing Jan 21, 2027.",
+      "resources": [
+        {
+          "label": "Motion to extend lease deadline",
+          "docket_no": "0554",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261210000000000002"
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-28",
+      "time_et": null,
+      "title": "Current deadline to assume or reject real estate leases (extension requested)",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "The section 365(d)(4) deadline, after which unexpired nonresidential real property leases are deemed rejected. The Debtors asked to move it to Mar 29, 2027 (Docket #554); the motion is set for Jan 21, 2027, and a timely motion normally keeps the deadline open until the court rules.",
+      "resources": [
+        {
+          "label": "Motion to extend lease deadline",
+          "docket_no": "0554",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261210000000000002"
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-29",
+      "time_et": "4:00 p.m.",
+      "title": "Objection deadline: Committee professionals' and Kirkland & Ellis first interim fee applications",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "Objections due to the first interim applications of Brown Rudnick (Docket #542), Morris James (#543), FTI Consulting (#544) and Kirkland & Ellis (#546), and Kirkland & Ellis's November monthly application (#545). Hearing Jan 21, 2027.",
+      "resources": [
+        {
+          "label": "Brown Rudnick First Interim Fee Application",
+          "docket_no": "0542",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261208000000000005"
+        },
+        {
+          "label": "Kirkland & Ellis First Interim Fee Application",
+          "docket_no": "0546",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261208000000000009"
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-30",
+      "time_et": "4:00 p.m.",
+      "title": "Objection deadline: Connect Distributors sale order (NASA SEWP VI contract)",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "Objections due to the proposed order approving the sale of Noble Supply & Logistics' NASA SEWP VI contract to Leider Enterprises Inc. (d/b/a Connect Distributors) for $250,000 (Docket #571). If none are filed, the court may enter the order without a hearing.",
+      "resources": [
+        {
+          "label": "APA and proposed sale order",
+          "docket_no": "0571",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261216000000000004"
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-25",
+      "time_et": null,
+      "title": "Milestone: conditional approval of combined disclosure statement and plan",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "Per the Final Cash Collateral Order (Docket #568, Exhibit 2), the Court must have conditionally approved a Combined Disclosure Statement and Joint Chapter 11 Plan, acceptable to the Prepetition Term Loan Agent, by this date. No plan had been filed through Docket #571.",
+      "resources": [
+        {
+          "label": "Final Cash Collateral Order (Exhibit 2, Milestones)",
+          "docket_no": "0568",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261216000000000001"
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-02-01",
+      "time_et": null,
+      "title": "Challenge deadline: lenders' liens and claims",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "Last day for the Committee or another party with standing to sue challenging the prepetition lenders' debt, liens or related claims, unless extended by agreement or court order (Final Cash Collateral Order, Docket #568, para. 17).",
+      "resources": [
+        {
+          "label": "Final Cash Collateral Order",
+          "docket_no": "0568",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261216000000000001"
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-03-31",
+      "time_et": null,
+      "title": "Milestone: plan confirmation",
+      "type": "deadline",
+      "status_override": null,
+      "location": null,
+      "notes": "Per the Final Cash Collateral Order (Docket #568, Exhibit 2), the Court must have approved the Combined Disclosure Statement and Plan and confirmed the plan by this date.",
+      "resources": [
+        {
+          "label": "Final Cash Collateral Order (Exhibit 2, Milestones)",
+          "docket_no": "0568",
+          "pdf_url": "https://veritaglobal.net/noble/document/2611369261216000000000001"
         }
       ]
     }
   ],
-  "as_of": "2026-12-08"
+  "as_of": "2026-12-17"
 }

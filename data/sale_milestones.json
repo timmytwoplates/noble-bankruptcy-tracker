@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-17",
   "petition_date": "2026-08-30",
   "process_type": "Dual-track: (1) court-supervised marketing & sale of some/all assets on a going-concern basis, run in parallel with (2) an orderly liquidation/monetization of inventory and receivables. Both tracks proceed simultaneously, not sequentially, per the First Day Declaration.",
   "investment_banker": "Portage Point Partners (via Triple P Securities, LLC) — also serves as Debtors' financial advisor / CTO provider (Triple P TRS, LLC)",
@@ -66,17 +66,37 @@
       "deadline_date": "2026-12-17",
       "event": "Final Order on cash collateral motion entered",
       "docket_source": "338 ¶33 (Exhibit 2)",
-      "status": "RESET — the Fourth Interim Order (Docket #481) requires the Final Order by 2026-12-17."
+      "status": "MET — the Final Order was entered 2026-12-16 (Docket #568) on a certification of counsel (Docket #563), with the Committee's agreement."
     },
     {
       "deadline_days_after_petition": null,
       "deadline_date": "2026-12-17",
       "event": "Sale of all/substantially all assets consummated (acceptable to the Prepetition Term Loan Agent)",
       "docket_source": "481 (Exhibit 2)",
-      "status": "RESET — the Fourth Interim Order (Docket #481) requires consummation of the sale approved at Docket #478 by 2026-12-17, under an APA reasonably acceptable to the Prepetition Term Loan Agent."
+      "status": "MET — the Briggs sale closed 2026-12-11 under an amended APA (Docket #556, #557)."
+    },
+    {
+      "deadline_days_after_petition": null,
+      "deadline_date": "2027-01-25",
+      "event": "Court enters an order (acceptable to the Prepetition Term Loan Agent) conditionally approving the Combined Disclosure Statement and Joint Chapter 11 Plan",
+      "docket_source": "568 (Exhibit 2)",
+      "status": "pending — new milestone in the Final Order; no plan filed through Docket #571."
+    },
+    {
+      "deadline_days_after_petition": null,
+      "deadline_date": "2027-03-31",
+      "event": "Court enters an order approving the Combined Disclosure Statement and Plan and confirming the Joint Chapter 11 Plan",
+      "docket_source": "568 (Exhibit 2)",
+      "status": "pending — new milestone in the Final Order."
     }
   ],
   "sale_timeline": [
+    {
+      "date": "1 business day after Auction (~2026-11-06)",
+      "event": "Notice of Auction Results filed",
+      "status": "FILED 2026-11-06 (Docket #437) — but the results are a piecemeal sale of Noble IQ plus some FSG inventory and the noble.com domain (~$9.35M combined), not a sale of the company as a going concern. Other bids for additional assets (likely including the larger DFS/SCS segments) were not qualified at this time.",
+      "docket_source": "219, 430, 437"
+    },
     {
       "date": "2026-10-02 (approx, 4 business days after Bidding Procedures Order)",
       "event": "Deadline to file/serve Sale Notice and Assumption & Assignment Notice",
@@ -106,12 +126,6 @@
       "event": "Auction (only if more than one Qualified Bid received)",
       "status": "ADJOURNED ONE DAY — the Notice of Adjournment of Auction (Docket #430, filed 11/3/26) moved the Auction from 11/4/26 to 11/5/26 at 10:00am ET; more than one Qualified Bid was already confirmed received, so the Auction is still proceeding, just a day later.",
       "docket_source": "219, 426, 430"
-    },
-    {
-      "date": "1 business day after Auction (~2026-11-06)",
-      "event": "Notice of Auction Results filed",
-      "status": "FILED 2026-11-06 (Docket #437) — but the results are a piecemeal sale of Noble IQ plus some FSG inventory and the noble.com domain (~$9.35M combined), not a sale of the company as a going concern. Other bids for additional assets (likely including the larger DFS/SCS segments) were not qualified at this time.",
-      "docket_source": "219, 430, 437"
     },
     {
       "date": "2026-11-09, 4:00pm ET",
@@ -144,13 +158,31 @@
       "docket_source": "506, 507"
     },
     {
+      "date": "2026-12-11",
+      "event": "Briggs APA amended and Noble IQ sale closed",
+      "status": "CLOSED — cash price cut to $5,460,362.00; three government contracts added and the Mountain Horse / Pine Bluff Arsenal order removed (Docket #556, #557).",
+      "docket_source": "556, 557"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Sale order for the noble.com domain to Booth.com Ltd",
+      "status": "APPROVED (Docket #566), on a certification of counsel (Docket #560).",
+      "docket_source": "560, 566"
+    },
+    {
       "date": "2026-12-17",
       "event": "Closing deadline for the Briggs sale and Final Order deadline on cash collateral (Fourth Interim Order milestones); next omnibus hearing",
-      "status": "pending",
-      "docket_source": "481, 444"
+      "status": "MET EARLY — Briggs closed Dec 11 (Docket #557); Final Order entered Dec 16 (Docket #568); the Dec 17 omnibus hearing was cancelled (Docket #564).",
+      "docket_source": "481, 444, 557, 564, 568"
+    },
+    {
+      "date": "2026-12-30, 4:00pm ET",
+      "event": "Objection deadline: proposed sale order for Connect Distributors (NASA SEWP VI contract, $250,000)",
+      "status": "pending — the court may enter the order without a hearing if no objection is filed (Docket #571).",
+      "docket_source": "571"
     }
   ],
-  "notes": "The bidding-procedures process is an OPEN auction process, not a pre-negotiated sale — any Qualified Bidder can participate. This is a meaningfully more uncertain path than a case that starts with a signed stalking-horse asset purchase agreement. Per Lansio Declaration (Docket #92), if a stalking horse is later designated, it would set a bidding floor. Court-approved bid procedures order was entered ahead of its own required deadline, signaling the case is proceeding on schedule so far. UPDATE (2026-10-15): The contested October 16 final cash-collateral hearing was cancelled and resolved instead by a consent Third Interim Order (Docket #338, entered 2026-10-14), which reset the lender-driven case milestones roughly a month later across the board (plan/disclosure statement filing now due 11/14, sale-approval order and final cash-collateral order both due 11/16, sale consummation now due 12/18). This was a negotiated, consensual extension — not a default — and the Committee's and the U.S. government's reservations of rights on the cash-collateral order were both resolved as part of it. The Debtors' KERP/KEIP, and the Kirkland & Ellis and Triple P TRS (CTO) retentions, were also finally approved the same day. UPDATE (2026-12-03): The Fourth Interim Cash Collateral Order (Docket #481, entered 2026-11-16 on a certification of counsel) replaced the milestones with two: Final Order by Dec 17, 2026, and sale consummation by Dec 17, 2026. The plan/disclosure-statement milestone is marked Reserved.",
+  "notes": "The bidding-procedures process is an OPEN auction process, not a pre-negotiated sale — any Qualified Bidder can participate. This is a meaningfully more uncertain path than a case that starts with a signed stalking-horse asset purchase agreement. Per Lansio Declaration (Docket #92), if a stalking horse is later designated, it would set a bidding floor. Court-approved bid procedures order was entered ahead of its own required deadline, signaling the case is proceeding on schedule so far. UPDATE (2026-10-15): The contested October 16 final cash-collateral hearing was cancelled and resolved instead by a consent Third Interim Order (Docket #338, entered 2026-10-14), which reset the lender-driven case milestones roughly a month later across the board (plan/disclosure statement filing now due 11/14, sale-approval order and final cash-collateral order both due 11/16, sale consummation now due 12/18). This was a negotiated, consensual extension — not a default — and the Committee's and the U.S. government's reservations of rights on the cash-collateral order were both resolved as part of it. The Debtors' KERP/KEIP, and the Kirkland & Ellis and Triple P TRS (CTO) retentions, were also finally approved the same day. UPDATE (2026-12-03): The Fourth Interim Cash Collateral Order (Docket #481, entered 2026-11-16 on a certification of counsel) replaced the milestones with two: Final Order by Dec 17, 2026, and sale consummation by Dec 17, 2026. The plan/disclosure-statement milestone is marked Reserved. UPDATE (2026-12-17): Both Fourth Interim milestones were met. The Briggs sale closed Dec 11 at an amended $5,460,362.00 cash (Docket #556, #557), and the Final Cash Collateral Order was entered Dec 16 (Docket #568). The Final Order sets new plan milestones: conditional approval of a combined disclosure statement and plan by Jan 25, 2027, and confirmation by Mar 31, 2027. The Booth.com domain sale was approved Dec 15 (Docket #566); Connect Distributors' NASA contract purchase awaits a Dec 30 objection deadline (Docket #571).",
   "source_docket_nos": {
     "bidding_procedures_motion": "0091",
     "lansio_declaration": "0092",
@@ -159,7 +191,12 @@
     "sale_order_briggs": "0478",
     "briggs_apa_and_proposed_order": "0460",
     "notice_of_successful_bids_additional_assets": "0506",
-    "cash_collateral_4th_interim_order": "0481"
+    "cash_collateral_4th_interim_order": "0481",
+    "briggs_apa_amendment": "0556",
+    "briggs_closing_notice": "0557",
+    "sale_order_booth": "0566",
+    "cash_collateral_final_order": "0568",
+    "connect_distributors_apa_and_proposed_order": "0571"
   },
   "process_type_source": "15",
   "investment_banker_source": "92",

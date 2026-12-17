@@ -7,22 +7,22 @@ A public, plain-English tracker for the Noble Supply & Logistics, LLC, et al. Ch
 - Repo: https://github.com/timmytwoplates/noble-bankruptcy-tracker
 - Docket source: https://veritaglobal.net/noble/document/list/6618 (public, no login)
 
-## 2. Current status (2026-12-08)
-- Docket loaded through #539 (Dec 7), with summaries for every entry.
-- Dec 7 filings were all professional fees: Cole Schotz's first interim application asks for $3,589,583.50 in fees plus $49,604.59 in expenses (Docket #538); its November bill is $917,030.50 (#537). Objections due Dec 28; interim fee hearing Jan 21, 2027 at 10:00 a.m. (added to the calendar).
-- New Dec 3: Mountain Horse, LLC cure objection (Docket #525) claims $16,893,367.56 versus $7,075,181.43 scheduled on its DLA-related supply contracts; no Debtor response yet.
-- Court approved the Noble IQ sale to Briggs Management Partners, LLC on Nov 14 (Docket #478) at $6,230,147.90 cash. Federal contracts need each agency's written consent (para. 26); the sale must close by Dec 17 (Docket #481).
-- Nov 24 notice (#506) named five more winners ($8.33M). WG Henschen, Peerless, Booth.com and those five have no sale order on the docket yet.
-- October operating reports parsed for the lead debtor, K.D. Analytical and Noble.com only (8 blank-form entities not parsed).
-- Published as artifact version 1796731600-d5c8.
+## 2. Current status (2026-12-17)
+- Docket loaded through #571 (Dec 16), with summaries for every entry.
+- Briggs (Noble IQ) sale CLOSED Dec 11 (Docket #557) after a Dec 11 APA amendment cut the cash price to $5,460,362.00 from $6,230,147.90, with no reason stated. The amendment added FBI, Secret Service and Canadian DND contracts and dropped the Mountain Horse / Pine Bluff Arsenal PO (#556).
+- Final cash collateral order entered Dec 16 by agreement with the Committee (#568; Dec 10 objection deadline confirmed at #563). Its 13-week budget runs to Mar 12, 2027: $39.2M receipts, $15.5M disbursements, $29.3M swept to the term lenders (owed about $134.3M). New milestones: conditional approval of a combined disclosure statement and plan by Jan 25, 2027; confirmation by Mar 31, 2027. Challenge deadline Feb 1, 2027.
+- Booth.com (noble.com domain) sale approved Dec 15 (#566). Connect Distributors' $250,000 purchase of the NASA SEWP VI contract: proposed order filed, objections due Dec 30 (#571).
+- Dec 17 omnibus hearing cancelled (#564). Lease rejections granted (#565). Lease decision deadline extension to Mar 29, 2027 requested (#554, hearing Jan 21). Raymond Leasing cure objection ($12,861.49 vs $4,544.90; #553).
+- No plan or disclosure statement filed through #571.
+- Published as artifact version 1797521244-8e8f.
 
 ## 3. Next steps
-- Watch for sale notices and proposed orders for the eight unapproved buyers; update `data/sale_results.json` (`deals`, `open_items`) and identify which contracts Wright Tool, DarkPulse and Connect Distributors bought.
-- Dec 17: final cash collateral hearing and order, Briggs closing deadline, omnibus hearing. Dec 10 is the reported final-order objection deadline (verify against Docket #481).
-- Watch for a Debtor reply or settlement on the Mountain Horse cure objection (#525; its Baker & Hostetler counsel moved pro hac vice at #535 and #536), and whether any buyer is taking its contracts.
-- No plan or disclosure statement filed through #539; the lender milestone is "Reserved".
-- Outcome of the District Court stay of the ~$8.46M DLA payment (Committee reservation, Docket #456) is not in the bankruptcy docket.
-- Parse the other eight October MORs if they stop being blank.
+- Watch for a combined disclosure statement and plan (conditional approval milestone Jan 25, 2027).
+- Watch for sale orders for WG Henschen, Peerless, Wright Tool, Proponent Defense, DarkPulse and RBA, and entry of the Connect Distributors order after Dec 30.
+- Watch for a Debtor response on the Mountain Horse (#525) and Raymond (#553) cure objections.
+- Jan 21, 2027 hearing: interim fee applications (#538, #539, #542 to #546) and the lease extension motion (#554).
+- Outcome of the District Court stay of the ~$8.46M DLA payment (Committee reservation, Docket #456) is still not in the bankruptcy docket.
+- No November MORs filed yet; parse them when they appear.
 
 ## 4. Architecture and key files
 - `data/*.json`: the source data. `scripts/build_bundle.py` (`FILES` dict) assembles them; `scripts/build_standalone.py` injects them into `template/dashboard_template.html` and writes `index.html`.
@@ -46,6 +46,7 @@ A public, plain-English tracker for the Noble Supply & Logistics, LLC, et al. Ch
 - Tools used locally: Python 3, `pdftotext`/`pdfdetach` (poppler/xpdf), `gh`.
 
 ## 7. Gotchas and open questions
+- Verita's Cloudflare check now loops in the built-in browser pane, and the GitHub Action refresh has failed with HTTP 403 every day since at least Dec 14. On Dec 17 the docket loaded only in Claude in Chrome (the user's own Chrome), which passed the check without a click. Its javascript tool truncates output at about 1,000 characters, so read text in slices.
 - `publish_files` in a scheduled desktop session can only attach files from the session's own folder: copy `index.html` there first (verify the sha256 matches), then publish.
 - Verita lists a filing hours after it hits the court's docket.
 - `pdftotext -layout` wraps table cells; read the page image when a name is ambiguous.
@@ -54,6 +55,7 @@ A public, plain-English tracker for the Noble Supply & Logistics, LLC, et al. Ch
 - #516 (Independent Suppliers Group letter) is a scan with no text layer.
 
 ## 8. Change log
+- 2026-12-17: Scheduled run (re-run in Claude in Chrome after the pane hit a Cloudflare loop). Added #540 to #571: Briggs APA amendment and closing, final cash collateral order with plan milestones, Booth.com sale order, Connect Distributors APA, interim fee applications, lease motions. Updated sale results, milestones, calendar; added a health entry. Published artifact 1797521244-8e8f.
 - 2026-12-08: Scheduled run. Added #528 to #539 (Dec 7 fee applications, certificates of no objection, Mountain Horse pro hac vice motions) and calendar entries for the Dec 28 fee objection deadline and the Jan 21, 2027 interim fee hearing. No health entry (nothing material changed). Published artifact 1796731600-d5c8.
 - 2026-12-04: Scheduled run. Added #525 to #527 (Mountain Horse cure objection, appearance, certificate of service), a sale open item and a health entry. Published artifact 1796399821-5371.
 - 2026-12-03: Catch-up through #524. Merged the Action's docket refresh and the routine's Nov 12 to 24 health entries. Updated sale results (approved Briggs sale, APA contract schedule, five Nov 24 buyers, third bidder), milestones, calendar, DLA stay note, October MORs, creditor note. MOR picker now shows the month.

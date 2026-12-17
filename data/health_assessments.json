@@ -1715,5 +1715,44 @@
         "event": "Deadline to file notices of removal (extended)"
       }
     ]
+  },
+  {
+    "as_of": "2026-12-17",
+    "indicator": "uncertain",
+    "indicator_label": "Dec 17 deadlines met early, but Briggs closed for $770K less and the case now turns to a plan",
+    "summary": "Both lender deadlines for Dec 17 were met ahead of time. The Noble IQ sale to Briggs closed Dec 11 (Docket #557), but only after an amendment cut the cash price to $5,460,362.00 from the $6,230,147.90 the court approved, with no reason given (Docket #556). The court entered the final cash collateral order on Dec 16 with the Committee's agreement (Docket #568). Its budget sweeps about $29.3M to the term lenders over 13 weeks and sets new deadlines: conditional approval of a combined disclosure statement and plan by Jan 25, 2027 and confirmation by Mar 31, 2027. The noble.com domain sale was approved (Docket #566), and Connect Distributors is buying a NASA contract for $250,000 (Docket #571). The cancelled Dec 17 hearing means no contested fights are pending in court right now.",
+    "positive_signals": [
+      "The Briggs sale closed Dec 11, ahead of the Dec 17 deadline (Docket #557)",
+      "Final cash collateral order entered by agreement with the Committee, ending the run of interim orders (Docket #568)",
+      "The 13-week budget projects $39.2M of receipts against $15.5M of spending through Mar 12, 2027 (Docket #568)",
+      "Second buyer approved (Booth.com, noble.com domain; Docket #566) and a third sale order proposed (Connect Distributors; Docket #571)",
+      "The lender milestones now point to a plan, which gives the case a defined exit path"
+    ],
+    "risk_signals": [
+      "Briggs paid $769,785.90 less cash than the court approved, and the amendment gives no reason (Docket #556)",
+      "The term lenders are owed about $134.3M (Docket #568); the budget sends about $29.3M of cash to them, leaving little sign of value for unsecured creditors",
+      "Tight plan timetable: no plan filed yet, but conditional approval is required by Jan 25, 2027 (Docket #568)",
+      "Six named buyers still have no sale order, and DFS, SCS and Noble International have no buyer for the business",
+      "Mountain Horse's $16.9M cure claim is unresolved (Docket #525); the Briggs amendment dropped its Pine Bluff Arsenal order (Docket #556)",
+      "Interim fee requests filed this month total more than $5M across the Debtors' and Committee's professionals (Docket #538, #542, #543, #544, #546)"
+    ],
+    "watch_next": [
+      {
+        "date": "2026-12-30",
+        "event": "Objection deadline on the Connect Distributors sale order (Docket #571)"
+      },
+      {
+        "date": "2027-01-21",
+        "event": "Hearing on first interim fee applications and the lease deadline extension (Docket #554)"
+      },
+      {
+        "date": "2027-01-25",
+        "event": "Milestone: conditional approval of a combined disclosure statement and plan (Docket #568)"
+      },
+      {
+        "date": "2027-02-01",
+        "event": "Deadline to challenge the lenders' liens and claims (Docket #568)"
+      }
+    ]
   }
 ]
